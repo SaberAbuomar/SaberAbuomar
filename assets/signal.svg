@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 284" width="1040" height="284" role="img" aria-labelledby="title desc">
+  <title id="title">Saber Abuomar · Computer Science and Engineering</title>
+  <desc id="desc">USF in Tampa, Florida. A field of stylized signal traces in green and gold.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".5">
+      <stop stop-color="#071c23"/><stop offset=".65" stop-color="#06352f"/><stop offset="1" stop-color="#061e26"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#55ffd0" stop-opacity="0"/><stop offset=".28" stop-color="#50f8cc"/><stop offset=".74" stop-color="#97ffe3"/><stop offset="1" stop-color="#30cfb5"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#b3ffe9" opacity=".22"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1040" height="284" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="284" fill="url(#base)"/>
+    <rect x="550" width="490" height="284" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="1.65">
+    <path d="M 570 100 C 630 100 638 97 678 100 S 711 100 747 71 S 783 -10 822 56 S 855 145 900 100 S 980 120 1080 71" opacity="0.32"/>
+    <path d="M 570 104 C 630 104 641 101 680 101 S 714 108 750 75 S 786 -9 825 60 S 858 149 903 102 S 983 124 1080 75" opacity="0.34"/>
+    <path d="M 570 108 C 630 108 645 105 683 103 S 717 115 753 79 S 789 -8 828 64 S 861 153 906 105 S 986 128 1080 79" opacity="0.36"/>
+    <path d="M 570 112 C 630 112 648 109 685 104 S 720 123 756 83 S 792 -7 831 68 S 864 157 909 107 S 989 132 1080 83" opacity="0.38"/>
+    <path d="M 570 116 C 630 116 651 113 687 105 S 723 130 759 87 S 795 -6 834 72 S 867 161 912 109 S 992 136 1080 87" opacity="0.40"/>
+    <path d="M 570 120 C 630 120 654 117 689 107 S 726 137 762 91 S 798 -5 837 76 S 870 165 915 112 S 995 140 1080 91" opacity="0.41"/>
+    <path d="M 570 124 C 630 124 657 121 691 109 S 729 145 765 95 S 801 -3 840 80 S 873 169 918 114 S 998 144 1080 95" opacity="0.43"/>
+    <path d="M 570 128 C 630 128 660 125 693 110 S 732 152 768 99 S 804 -2 843 84 S 876 173 921 117 S 1001 148 1080 99" opacity="0.45"/>
+    <path d="M 570 132 C 630 132 662 129 695 112 S 735 158 771 103 S 807 0 846 88 S 879 177 924 119 S 1004 152 1080 103" opacity="0.47"/>
+    <path d="M 570 136 C 630 136 665 133 696 114 S 739 165 775 107 S 811 1 850 92 S 883 181 928 122 S 1008 156 1080 107" opacity="0.49"/>
+    <path d="M 570 140 C 630 140 667 137 698 116 S 742 171 778 111 S 814 3 853 96 S 886 185 931 125 S 1011 160 1080 111" opacity="0.51"/>
+    <path d="M 570 144 C 630 144 669 141 699 119 S 745 178 781 115 S 817 5 856 100 S 889 189 934 128 S 1014 164 1080 115" opacity="0.53"/>
+    <path d="M 570 148 C 630 148 671 145 701 121 S 748 184 784 119 S 820 8 859 104 S 892 193 937 131 S 1017 168 1080 119" opacity="0.55"/>
+    <path d="M 570 152 C 630 152 672 149 702 124 S 751 189 787 123 S 823 10 862 108 S 895 197 940 134 S 1020 172 1080 123" opacity="0.57"/>
+    <path d="M 570 156 C 630 156 674 153 702 127 S 754 195 790 127 S 826 13 865 112 S 898 201 943 137 S 1023 176 1080 127" opacity="0.58"/>
+    <path d="M 570 160 C 630 160 675 157 703 130 S 757 200 793 131 S 829 16 868 116 S 901 205 946 141 S 1026 180 1080 131" opacity="0.60"/>
+    <path d="M 570 164 C 630 164 675 161 704 133 S 760 204 796 135 S 832 20 871 120 S 904 209 949 144 S 1029 184 1080 135" opacity="0.62"/>
+    <path d="M 570 168 C 630 168 676 165 704 137 S 763 209 799 139 S 835 23 874 124 S 907 213 952 148 S 1032 188 1080 139" opacity="0.64"/>
+    <path d="M 570 172 C 630 172 676 169 704 141 S 766 213 802 143 S 838 27 877 128 S 910 217 955 152 S 1035 192 1080 143" opacity="0.66"/>
+    <path d="M 570 176 C 630 176 676 173 704 145 S 769 217 805 147 S 841 31 880 132 S 913 221 958 156 S 1038 196 1080 147" opacity="0.68"/>
+    <path d="M 570 180 C 630 180 675 177 704 149 S 772 220 808 151 S 844 36 883 136 S 916 225 961 160 S 1041 200 1080 151" opacity="0.70"/>
+    <path d="M 570 184 C 630 184 675 181 703 154 S 775 224 811 155 S 847 40 886 140 S 919 229 964 165 S 1044 204 1080 155" opacity="0.72"/>
+    <path d="M 570 188 C 630 188 674 185 702 159 S 778 227 814 159 S 850 45 889 144 S 922 233 967 169 S 1047 208 1080 159" opacity="0.74"/>
+    <path d="M 570 192 C 630 192 672 189 702 164 S 781 229 817 163 S 853 50 892 148 S 925 237 970 174 S 1050 212 1080 163" opacity="0.75"/>
+    <path d="M 570 196 C 630 196 671 193 701 169 S 784 232 820 167 S 856 56 895 152 S 928 241 973 179 S 1053 216 1080 167" opacity="0.77"/>
+    <path d="M 570 200 C 630 200 669 197 699 175 S 787 234 823 171 S 859 61 898 156 S 931 245 976 184 S 1056 220 1080 171" opacity="0.79"/>
+    <path d="M 570 204 C 630 204 667 201 698 180 S 790 235 826 175 S 862 67 901 160 S 934 249 979 189 S 1059 224 1080 175" opacity="0.81"/>
+    <path d="M 570 208 C 630 208 665 205 696 186 S 794 237 830 179 S 866 73 905 164 S 938 253 983 194 S 1063 228 1080 179" opacity="0.83"/>
+    <path d="M 570 212 C 630 212 662 209 695 192 S 797 238 833 183 S 869 80 908 168 S 941 257 986 199 S 1066 232 1080 183" opacity="0.85"/>
+    <path d="M 570 216 C 630 216 660 213 693 198 S 800 240 836 187 S 872 86 911 172 S 944 261 989 205 S 1069 236 1080 187" opacity="0.87"/>
+    <path d="M 570 220 C 630 220 657 217 691 205 S 803 241 839 191 S 875 93 914 176 S 947 265 992 210 S 1072 240 1080 191" opacity="0.89"/>
+    <path d="M 570 224 C 630 224 654 221 689 211 S 806 241 842 195 S 878 99 917 180 S 950 269 995 216 S 1075 244 1080 195" opacity="0.91"/>
+    <path d="M 570 228 C 630 228 651 225 687 217 S 809 242 845 199 S 881 106 920 184 S 953 273 998 221 S 1078 248 1080 199" opacity="0.92"/>
+    <path d="M 570 232 C 630 232 648 229 685 224 S 812 243 848 203 S 884 113 923 188 S 956 277 1001 227 S 1081 252 1080 203" opacity="0.94"/>
+    <path d="M 570 236 C 630 236 645 233 683 231 S 815 243 851 207 S 887 120 926 192 S 959 281 1004 233 S 1084 256 1080 207" opacity="0.96"/>
+    <path d="M 570 240 C 630 240 641 237 680 237 S 818 244 854 211 S 890 127 929 196 S 962 285 1007 238 S 1087 260 1080 211" opacity="0.98"/>
+    <path d="M 570 244 C 630 244 638 241 678 244 S 821 244 857 215 S 893 134 932 200 S 965 289 1010 244 S 1090 264 1080 215" opacity="1.00" stroke="#ffda84" stroke-width="3"/>
+    </g>
+    <path d="M571 244H498" fill="none" stroke="#ffda84" stroke-width="3"/>
+    <circle cx="498" cy="244" r="5" fill="#ffda84"/>
+    <g transform="translate(50 62)" stroke="#ffda84" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0h10l6-12 9 26 9-35 8 21h12"/>
+    </g>
+    <text x="124" y="70" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="bold" letter-spacing="3" fill="#9af6d9">USF  /  TAMPA, FL</text>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="46" y="157" font-size="76" font-weight="700" letter-spacing="-3.2" fill="#f5fff9">Saber Abuomar</text>
+      <text x="50" y="211" font-size="29" fill="#cff3e8">Computer Science &amp; Engineering</text>
+    </g>
+  </g>
+</svg>
