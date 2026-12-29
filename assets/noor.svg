@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" width="480" height="208" role="img" aria-labelledby="title desc">
+  <title id="title">N.O.O.R. command frequencies</title>
+  <desc id="desc">One second of idealized sine waves. A 6 Hz target selects an item. A 15 Hz target moves to the next item.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#84dbcc" opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="208" rx="16" fill="#09262b"/>
+  <rect width="480" height="208" rx="16" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <path d="M20 104H460" stroke="#335451" stroke-width="2"/>
+    <g transform="translate(0 58)" fill="#80f7d7">
+      <text x="87" y="9" text-anchor="end" font-size="26">6 Hz</text>
+      <path stroke="#80f7d7" opacity=".4" d="M104 0h240"/>
+      <path fill="none" stroke="#80f7d7" stroke-width="3.7" stroke-linecap="round" d="M104 0q10 -48 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0"/>
+      <rect x="358" y="-23" width="108" height="46" rx="10" fill-opacity=".1" stroke="#80f7d7" stroke-opacity=".5"/>
+      <text x="412" y="8" text-anchor="middle" font-size="22">SELECT</text>
+    </g>
+    <g transform="translate(0 150)" fill="#ffda84">
+      <text x="87" y="9" text-anchor="end" font-size="26">15 Hz</text>
+      <path stroke="#ffda84" opacity=".4" d="M104 0h240"/>
+      <path fill="none" stroke="#ffda84" stroke-width="3" stroke-linecap="round" d="M104 0q4 -48 8 0t8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0"/>
+      <rect x="358" y="-23" width="108" height="46" rx="10" fill-opacity=".1" stroke="#ffda84" stroke-opacity=".5"/>
+      <text x="412" y="8" text-anchor="middle" font-size="22">NEXT</text>
+    </g>
+  </g>
+</svg>
