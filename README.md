@@ -1,4 +1,4 @@
-<img src="./assets/signal.svg" width="100%" alt="Saber Abuomar · Computer Science &amp; Engineering · USF, Tampa, Florida">
+<img src="./assets/blueprint.svg" width="100%" alt="Saber Abuomar · Computer Science &amp; Engineering · USF, Tampa, Florida. Drawings of an EEG headset and an OAK-D Lite camera.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saberabuomar"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
