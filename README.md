@@ -1,17 +1,32 @@
 # Saber Abuomar
 
-I study Computer Science & Engineering at the University of South Florida. I’m interested in the moment a noisy sensor reading becomes a decision. When should a headset register a selection? When should a scooter warn its rider?
+I study Computer Science & Engineering at the University of South Florida. I build systems that turn noisy sensor readings into decisions. When should a headset register a selection? When should a scooter warn its rider?
 
-### [N.O.O.R.](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader) · EEG control
+## Selected Work
 
-My team won the **Health Care track at HackaBull VII** with a two-command communication prototype. I worked on the backend that turned EEG readings into `SELECT` and `NEXT`. The targets flickered at 6 Hz and 15 Hz. We required five matching detections in a row to reduce accidental selections.
+### [N.O.O.R.](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader) · Hands-free communication
 
-### [LiGuard](https://github.com/SaberAbuomar/Scooter-Guard-Laptop) · Computer vision
+**Health Care winner at HackaBull VII** · EEG, Python, FastAPI
 
-After two scooter crashes among people I knew, I wanted to see whether a rear-facing camera could tell an approaching car from one passing alongside. I proposed the project and tested the OAK-D Lite’s depth estimates against tape measurements. A reading of 2.40 m came out to 2.134 m on the tape. That gap led us to investigate calibration.
+I worked on the backend that translated brain responses to two flickering targets into menu commands. Looking at the 6 Hz target meant `SELECT`, and 15 Hz meant `NEXT`. To reduce accidental selections, we waited for five consecutive matches before acting.
 
-### [BCI Build Sprint](https://bciusf.club/) · Teaching at USF
+### [LiGuard](https://github.com/SaberAbuomar/Scooter-Guard-Laptop) · Scooter collision warnings
 
-As Tech Chair of the [Brain Computer Interface Club](https://bullsconnect.usf.edu/bcic/leadership-team/), I helped organize a 12-hour hackathon and led two workshops. The first covered using AI to plan a project. The second took teams through EMOTIV headset setup and signal checks.
+**[Run the simulation](https://github.com/SaberAbuomar/Scooter-Guard-Laptop#try-it-without-a-camera)** · [13 tests](https://github.com/SaberAbuomar/Scooter-Guard-Laptop/blob/main/test_liguard.py) · Python, NumPy, OAK-D Lite
 
-[Project portfolio](https://devpost.com/SaberAbuomar) · [LinkedIn](https://www.linkedin.com/in/saberabuomar) · [Build Sprint website source](https://github.com/SaberAbuomar/bciusf-site)
+After two people I knew crashed their scooters, I proposed a rear-facing warning system and tested the camera’s depth estimates against a tape measure. The simulation shows why speed alone isn’t enough. Two cars approach at 3 m/s, but only the one directly behind the scooter triggers a warning.
+
+### More team projects
+
+| Project | What we built |
+| --- | --- |
+| **[ROARchery](https://devpost.com/software/rawrchery)** | A VR bow controlled by forearm muscle activity. We calibrated the draw for each player and used a vibrating vest to signal which direction a hit came from. |
+| **[G.R.A.S.P.](https://devpost.com/software/g-r-a-s-p)** | A grip-assistance prototype. Our team used an ESP32 and a single servo to press both intensity buttons on a stimulation unit. |
+| **[CogniVoice](https://devpost.com/software/cognivoice)** | A communication tool that lets users choose a suggested reply and hear it spoken aloud. I built the website and helped set up the EEG headset. |
+| **[NeurASSURE](https://devpost.com/software/neurassure)** | A prototype that pairs EEG readings with spoken descriptions of a camera’s view. I helped set up the EMOTIV headset. |
+
+## Teaching at USF
+
+As Tech Chair of the [Brain Computer Interface Club](https://bullsconnect.usf.edu/bcic/leadership-team/), I helped organize [BCI Build Sprint](https://bciusf.club/), a 12-hour hackathon. I led workshops on planning a project with AI and getting a reliable signal from an EMOTIV headset.
+
+[Build Sprint website source](https://github.com/SaberAbuomar/bciusf-site) · [Devpost portfolio](https://devpost.com/SaberAbuomar) · [LinkedIn](https://www.linkedin.com/in/saberabuomar)
