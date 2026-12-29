@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="title desc">
+<title id="title">Saber Abuomar · Computer Science and Engineering · USF</title>
+<desc id="desc">An engineering sketchbook with a wearable EEG headset and an OAK-D Lite camera. Its two stereo lenses are 75 millimeters apart.</desc>
+<defs>
+<linearGradient id="blue" x2=".92" y2=".58"><stop stop-color="#0a2349"/><stop offset=".62" stop-color="#123b71"/><stop offset="1" stop-color="#0a2c59"/></linearGradient>
+<pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M20 0v100M40 0v100M60 0v100M80 0v100M0 20h100M0 40h100M0 60h100M0 80h100" stroke="#90ceff" stroke-width="1" opacity=".13"/><path d="M0 100V0H100" fill="none" stroke="#92cfff" stroke-width="2" opacity=".21"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+.k0{stroke-dasharray:257;animation:k0 10s linear infinite}@keyframes k0{0%,1.2%{stroke-dashoffset:257;opacity:0}1.36%{opacity:1}14.4%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k1{stroke-dasharray:114;animation:k1 10s linear infinite}@keyframes k1{0%,3.8%{stroke-dashoffset:114;opacity:0}3.96%{opacity:1}15.8%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k2{stroke-dasharray:100;animation:k2 10s linear infinite}@keyframes k2{0%,5.5%{stroke-dashoffset:100;opacity:0}5.66%{opacity:1}13.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k3{stroke-dasharray:100;animation:k3 10s linear infinite}@keyframes k3{0%,5.5%{stroke-dashoffset:100;opacity:0}5.66%{opacity:1}13.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k4{animation:k4 10s linear infinite}@keyframes k4{0%,11.7%{opacity:0}14.5%,92%{opacity:1}100%{opacity:0}}
+.k5{stroke-dasharray:112;animation:k5 10s linear infinite}@keyframes k5{0%,9.5%{stroke-dashoffset:112;opacity:0}9.66%{opacity:1}17.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k6{stroke-dasharray:112;animation:k6 10s linear infinite}@keyframes k6{0%,9.5%{stroke-dashoffset:112;opacity:0}9.66%{opacity:1}17.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k7{animation:k7 10s linear infinite}@keyframes k7{0%,15.7%{opacity:0}18.5%,92%{opacity:1}100%{opacity:0}}
+.k8{stroke-dasharray:94;animation:k8 10s linear infinite}@keyframes k8{0%,13%{stroke-dashoffset:94;opacity:0}13.16%{opacity:1}20.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k9{stroke-dasharray:94;animation:k9 10s linear infinite}@keyframes k9{0%,13%{stroke-dashoffset:94;opacity:0}13.16%{opacity:1}20.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k10{animation:k10 10s linear infinite}@keyframes k10{0%,19.2%{opacity:0}22%,92%{opacity:1}100%{opacity:0}}
+.k11{stroke-dasharray:74;animation:k11 10s linear infinite}@keyframes k11{0%,16%{stroke-dashoffset:74;opacity:0}16.16%{opacity:1}23.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k12{stroke-dasharray:74;animation:k12 10s linear infinite}@keyframes k12{0%,16%{stroke-dashoffset:74;opacity:0}16.16%{opacity:1}23.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k13{animation:k13 10s linear infinite}@keyframes k13{0%,22.2%{opacity:0}25%,92%{opacity:1}100%{opacity:0}}
+.k14{stroke-dasharray:101;animation:k14 10s linear infinite}@keyframes k14{0%,11%{stroke-dashoffset:101;opacity:0}11.16%{opacity:1}18.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k15{stroke-dasharray:101;animation:k15 10s linear infinite}@keyframes k15{0%,11%{stroke-dashoffset:101;opacity:0}11.16%{opacity:1}18.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k16{animation:k16 10s linear infinite}@keyframes k16{0%,17.2%{opacity:0}20%,92%{opacity:1}100%{opacity:0}}
+.k17{stroke-dasharray:96;animation:k17 10s linear infinite}@keyframes k17{0%,14.5%{stroke-dashoffset:96;opacity:0}14.66%{opacity:1}22.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k18{stroke-dasharray:96;animation:k18 10s linear infinite}@keyframes k18{0%,14.5%{stroke-dashoffset:96;opacity:0}14.66%{opacity:1}22.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k19{animation:k19 10s linear infinite}@keyframes k19{0%,20.7%{opacity:0}23.5%,92%{opacity:1}100%{opacity:0}}
+.k20{stroke-dasharray:62;animation:k20 10s linear infinite}@keyframes k20{0%,18%{stroke-dashoffset:62;opacity:0}18.16%{opacity:1}25.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k21{stroke-dasharray:62;animation:k21 10s linear infinite}@keyframes k21{0%,18%{stroke-dashoffset:62;opacity:0}18.16%{opacity:1}25.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k22{animation:k22 10s linear infinite}@keyframes k22{0%,24.2%{opacity:0}27%,92%{opacity:1}100%{opacity:0}}
+.k23{animation:k23 10s linear infinite}@keyframes k23{0%,12%{opacity:0}16.5%,92%{opacity:1}100%{opacity:0}}
+.k24{stroke-dasharray:403;animation:k24 10s linear infinite}@keyframes k24{0%,10.8%{stroke-dashoffset:403;opacity:0}10.96%{opacity:1}28.3%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k25{stroke-dasharray:660;animation:k25 10s linear infinite}@keyframes k25{0%,6.2%{stroke-dashoffset:660;opacity:0}6.36%{opacity:1}29.4%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k26{stroke-dasharray:654;animation:k26 10s linear infinite}@keyframes k26{0%,10.2%{stroke-dashoffset:654;opacity:0}10.36%{opacity:1}32.3%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k27{animation:k27 10s linear infinite}@keyframes k27{0%,21.5%{opacity:0}26%,92%{opacity:1}100%{opacity:0}}
+.k28{stroke-dasharray:102;animation:k28 10s linear infinite}@keyframes k28{0%,19.5%{stroke-dashoffset:102;opacity:0}19.66%{opacity:1}26.5%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k29{animation:k29 10s linear infinite}@keyframes k29{0%,23.7%{opacity:0}26.7%,92%{opacity:1}100%{opacity:0}}
+.k30{stroke-dasharray:165;animation:k30 10s linear infinite}@keyframes k30{0%,23.1%{stroke-dashoffset:165;opacity:0}23.26%{opacity:1}30.1%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k31{animation:k31 10s linear infinite}@keyframes k31{0%,27.3%{opacity:0}30.3%,92%{opacity:1}100%{opacity:0}}
+.k32{stroke-dasharray:102;animation:k32 10s linear infinite}@keyframes k32{0%,26.7%{stroke-dashoffset:102;opacity:0}26.86%{opacity:1}33.7%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k33{animation:k33 10s linear infinite}@keyframes k33{0%,30.9%{opacity:0}33.9%,92%{opacity:1}100%{opacity:0}}
+.k34{animation:k34 10s linear infinite}@keyframes k34{0%,28%{opacity:0}32.5%,92%{opacity:1}100%{opacity:0}}
+.k35{stroke-dasharray:55;animation:k35 10s linear infinite}@keyframes k35{0%,31.3%{stroke-dashoffset:55;opacity:0}31.46%{opacity:1}35.3%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k36{stroke-dasharray:209;animation:k36 10s linear infinite}@keyframes k36{0%,34%{stroke-dashoffset:209;opacity:0}34.16%{opacity:1}40.2%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k37{animation:k37 10s linear infinite}@keyframes k37{0%,39.5%{opacity:0}44%,92%{opacity:1}100%{opacity:0}}
+.k38{stroke-dasharray:99;animation:k38 10s linear infinite}@keyframes k38{0%,31.3%{stroke-dashoffset:99;opacity:0}31.46%{opacity:1}36.8%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k39{stroke-dasharray:30;animation:k39 10s linear infinite}@keyframes k39{0%,35.9%{stroke-dashoffset:30;opacity:0}36.06%{opacity:1}38.9%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k40{stroke-dasharray:88;animation:k40 10s linear infinite}@keyframes k40{0%,37.7%{stroke-dashoffset:88;opacity:0}37.86%{opacity:1}44.2%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.k41{stroke-dasharray:35;animation:k41 10s linear infinite}@keyframes k41{0%,42.1%{stroke-dashoffset:35;opacity:0}42.26%{opacity:1}45.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.wipeeeg{animation:wipeeeg 10s linear infinite}@keyframes wipeeeg{0%,38.8%{transform:scaleX(0)}49.3%,100%{transform:scaleX(1)}}
+.k42{animation:k42 10s linear infinite}@keyframes k42{0%,38.8%{opacity:0}39.5%,92%{opacity:1}100%{opacity:0}}
+.wipeoak{animation:wipeoak 10s linear infinite}@keyframes wipeoak{0%,45.8%{transform:scaleX(0)}56.3%,100%{transform:scaleX(1)}}
+.k43{animation:k43 10s linear infinite}@keyframes k43{0%,45.8%{opacity:0}46.5%,92%{opacity:1}100%{opacity:0}}
+.k44{stroke-dasharray:170;animation:k44 10s linear infinite}@keyframes k44{0%,55.8%{stroke-dashoffset:170;opacity:0}55.96%{opacity:1}60.6%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+}
+</style>
+<rect width="1280" height="400" fill="url(#blue)"/><rect width="1280" height="400" fill="url(#grid)"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M21 21H1259V379H21Z" stroke="#9cd4fa" stroke-width="1.2" opacity=".54"/>
+<path d="M11 21h20m-10 -10v20" stroke="#eef8ff" stroke-width="1.7" />
+<path d="M11 379h20m-10 -10v20" stroke="#eef8ff" stroke-width="1.7" />
+<path d="M1249 21h20m-10 -10v20" stroke="#eef8ff" stroke-width="1.7" />
+<path d="M1249 379h20m-10 -10v20" stroke="#eef8ff" stroke-width="1.7" />
+<path d="M40 21v4M40 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M60 21v4M60 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M80 21v4M80 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M100 21v4M100 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M120 21v9M120 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M140 21v4M140 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M160 21v4M160 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M180 21v4M180 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M200 21v4M200 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M220 21v9M220 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M240 21v4M240 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M260 21v4M260 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M280 21v4M280 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M300 21v4M300 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M320 21v9M320 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M340 21v4M340 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M360 21v4M360 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M380 21v4M380 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M400 21v4M400 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M420 21v9M420 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M440 21v4M440 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M460 21v4M460 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M480 21v4M480 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M500 21v4M500 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M520 21v9M520 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M540 21v4M540 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M560 21v4M560 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M580 21v4M580 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M600 21v4M600 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M620 21v9M620 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M640 21v4M640 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M660 21v4M660 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M680 21v4M680 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M700 21v4M700 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M720 21v9M720 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M740 21v4M740 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M760 21v4M760 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M780 21v4M780 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M800 21v4M800 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M820 21v9M820 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M840 21v4M840 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M860 21v4M860 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M880 21v4M880 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M900 21v4M900 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M920 21v9M920 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M940 21v4M940 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M960 21v4M960 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M980 21v4M980 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1000 21v4M1000 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1020 21v9M1020 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1040 21v4M1040 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1060 21v4M1060 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1080 21v4M1080 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1100 21v4M1100 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1120 21v9M1120 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1140 21v4M1140 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1160 21v4M1160 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1180 21v4M1180 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1200 21v4M1200 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1220 21v9M1220 379v-9" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<path d="M1240 21v4M1240 379v-4" stroke="#9cd4fa" stroke-width="1" opacity=".47"/>
+<g opacity=".5">
+<path d="M63 126H619 M63 214H619 M78 112V227 M601 112V227" stroke="#9cd4fa" stroke-width="1" stroke-dasharray="17 7 3 7"/>
+</g>
+<text x="127" y="90" fill="#9cd4fa" font-family="Consolas, Liberation Mono, monospace" font-size="24" letter-spacing="3.4">USF  /  TAMPA, FL</text>
+<path d="M71 90l9-17" stroke="#ffcf69" stroke-width="4.5" />
+<path d="M82 90l9-17" stroke="#ffcf69" stroke-width="4.5" />
+<path d="M93 90l9-17" stroke="#ffcf69" stroke-width="4.5" />
+<path d="M104 90l9-17" stroke="#ffcf69" stroke-width="4.5" />
+<path transform="translate(59 211) rotate(-1.8) scale(1.035 1.16)" fill="#eef8ff" d="M 26.6,6.5Q24.8,6 23.7,5.6 22.6,5.3 22.6,5.3 22.8,4.8 22.4,4.4 22.1,4 21,3.9q-1.5,-1-3.1,-2.8-1.6,-1.8-2.8,-3.7-1.2,-1.9-1.6,-2.8-0.7,-1.5 0.1,-1.8 0.8,-0.4 1.9,-0.9 1.1,-0.8 2.3,-1.2 1.3,-0.4 2.1,1.3 1.3,2.3 4,3.9 2.8,1.6 6.3,1.9 3.6,0.3 7.2,-1.2 2.4,-1.1 2.6,-3 0.2,-2-1.5,-4.6-0.3,-0.8-0.9,-1.3-0.5,-0.5-1.6,-1.3-1,-0.8-2.9,-2.6-1.5,-0.7-2.8,-1.3-1.2,-0.6-2.6,-1.3-1.6,-0.8-3.6,-2.2-2,-1.5-3.7,-3.2-1.7,-1.8-2.6,-3.4-1.6,-1.5-2,-4.1-0.4,-2.7 0.1,-5.7 0.6,-3 1.9,-5.4 0.6,-1.4 2.2,-3.6 1.6,-2.3 3.6,-4.7 2,-2.4 3.8,-4.3 1.9,-2 3,-2.7 0.8,-0.8 1.7,-1.6 0.9,-0.9 0.9,-0.9 0.1,-0.5 0.3,-0.5 0.3,0 0.3,0 0.5,-0.3 2.2,-1 1.7,-0.7 3.7,-2.6 6.7,-3.2 11.4,-4.3 4.7,-1.2 7.4,-1.2v0 0q2.5,0.1 4.9,1.4 2.4,1.2 4.1,3.1 1.8,1.9 2.1,4.3 0.7,2.4-0.7,5.8-1.3,3.3-3.7,6.3-2.3,2.9-4.8,4.3-2.8,1.2-4.8,0.3-1.9,-0.9-1.8,-2.8 0,-0.8 0.5,-1.9 0.6,-1.1 3.1,-3.9 3.2,-4.7 3.4,-6.7 0.2,-2-1.8,-2.3-0.6,-0.2-2.3,0.1-1.7,0.3-3.7,0.8-1.9,0.4-3.4,0.9-1.4,0.5-1.4,0.7 0,0 0,0.3 0,0.3-0.4,0.2-0.2,0-1.4,0.7-1.1,0.6-2.7,1.6-1.6,1-3.2,2.1-1.5,1-2.6,1.8-1.1,0.8-1.2,1-0.2,1.1-2.3,2-2,1.2-3.5,3.4-1.5,2.2-3.5,5.6-1.7,2.3-2.4,5-0.7,2.6 0,4.2 0.5,1.6 2.7,3.2 2.3,1.5 6.2,3.8 3.4,1.9 6.4,4 3,2.1 5.1,4.1 2.1,1.9 2.7,3.2 1.2,1.7 1.4,3.9 0.3,2.2 0,4.3-0.2,2-0.6,3.3Q48,-0.5 46.5,1.3 45.1,3.1 43.9,3 42.8,3.3 42.2,3.7 41.7,4.1 41,4.4 40.3,4.8 37.7,5.3 35.1,5.9 32,6.2 28.9,6.6 26.6,6.5Zm 34.3,-8.6q-0.4,-0.8-1.8,-1.6-1.3,-0.8-1.3,-1.2 0,-0.4-0.5,-1.2-0.4,-0.9-0.8,-1.3-0.5,-0.6 0.3,-2.9 0.8,-2.4 2.4,-5.8 1.6,-3.4 3.5,-6.9 0.8,-0.8 1.6,-2.1 0.8,-1.3 1.2,-1.7 0,-0.4 0.3,-0.7 0.3,-0.4 0.7,-0.4l0.8,-1.6q0.2,-0.4 1.2,-1.6 1.1,-1.2 2.6,-2.6 1.5,-1.5 3,-2.8 1.6,-1.3 2.6,-1.9 2.1,-1.4 4.3,-1.3 2.3,0.1 3.9,1.4 0.3,0.3 1.3,1.2 1.1,0.9 2.4,2 1.4,1.1 2.4,2l3.7,3.3-1.7,5q-1.3,4-0.7,7 0.7,3 1.9,5.2 0.5,1.1 1.3,1.7 0.9,0.6 2.3,0.8 0.8,0.1 1.5,0.6 0.7,0.5 0.7,1.6 0,2.4-0.9,3.5-0.8,1-1.8,1.2-3.3,0.4-6.3,-0.7-3,-1.1-5.4,-5.7-0.4,-0.6-1.1,-2.2-0.6,-1.7-0.7,-2.2-0.4,0.5-1.1,1.3-0.6,0.7-1.2,1.3-7.1,7.2-12.2,9.4-5,2.1-8.4,-0.1zm 5.5,-8.3q0.7,0.1 2.2,-0.7 1.5,-0.9 4,-2.9 3.4,-2.9 5.6,-4.8 2.2,-1.9 4.3,-4.9l2.2,-3.6q-1,-2.3-1.8,-3-0.8,-0.7-1.6,-0.7-1.3,0-3.1,1.7-1.8,1.6-4.1,4.8-2.2,3.1-5,7.8-1.3,2.2-2,4.3zm 49.6,9.8q-2,-0.2-3.2,-1-1.1,-0.9-1.7,-2.2-0.8,-0.9-1,-1.4-0.1,-0.5 0,-0.9 0.5,0 0.9,0 0.4,-0.1 0.5,-0.4 0,-0.3 0.3,-0.4 0.4,-0.1 0.8,0 1.9,0.1 4.6,-1.3 2.8,-1.4 6.1,-3.9 3.3,-2.6 6.6,-5.6 2.6,-3.4 3.6,-5 1.1,-1.6 1.1,-2.4 0.1,-0.9-0.4,-1.8-0.4,-0.8-1.9,-0.8-1.5,0-4.6,2-4.3,2.7-6.9,5-2.6,2.3-4.8,5.2-0.8,1-1.8,2.2-0.9,1.1-1.6,1.9-0.6,0.8-0.6,0.8 0,0.4-1.2,1-1.1,0.6-1.9,0.6-0.4,-0.2-1.1,-0.7-0.6,-0.6-0.8,-1.5-0.9,-0.7-1.5,-1.2-0.6,-0.6-0.6,-1.9 0,-0.8 0.2,-2 0.3,-1.2 0.8,-3.1 0.6,-2.6 1.3,-5.4 0.7,-2.9 1.3,-4.9 0.7,-2.1 1,-2.3 0,0 0.4,-0.9 0.4,-0.9 0.4,-2.1 0.2,-1.2 0.6,-2.1 0.5,-0.9 0.5,-1.3 0.4,-0.3 1.2,-2.4 0.8,-2.1 2,-5.5 0,-0.3 0.7,-1.9 0.7,-1.7 1.7,-3.9 1,-2.3 2,-4.7 1.1,-2.5 1.8,-4.4 1.2,-1.7 2,-3.4 0.9,-1.8 1.6,-2.1 0.5,-0.1 1.7,0.4 1.3,0.5 2.6,1.3 1.3,0.8 1.8,1.6 0.3,0.5 0.3,1 0.1,0.5-0.4,1.7-0.5,1.1-1.7,3.7-1.2,2.5-3.4,7.1-2.8,6-4.4,10-1.5,4-2.5,6.9-0.9,2.9-1.9,5.5l-0.5,2.2 2.6,-2.9q1,-1 2.1,-1.9 1.1,-0.9 2.4,-1.8 0.8,-0.6 2.1,-1.2 1.4,-0.7 2.7,-1.2 1.3,-0.5 1.9,-0.6 0.3,-0.1 2,-0.4 1.8,-0.4 3.5,-0.4 2.2,0 3.8,1.6 1.7,1.5 3,3.7 1.1,2.1 0.8,5.4-0.3,3.2-1.7,5.5-0.5,0.4-1,1.1-0.5,0.6-0.5,1-0.1,0.7-1.8,2.9-1.7,2.1-3.4,4-1.8,1.9-4.4,3.8-2.6,1.8-5.2,3.3-2.5,1.4-4.3,2-0.8,0.1-2.3,0.4-1.5,0.2-2.3,0.4zM 157.6,1.8q-5.5,0-8.5,-3.2-2.9,-3.2-2.9,-9.8 0,-3.6 1.3,-7.9 1.4,-4.3 3.6,-8.4 2.3,-4.1 5,-7.1 2.7,-3.1 5.4,-4.3 1,-0.5 2.1,-0.7 1.2,-0.3 2.3,-0.3 1.2,0 2.6,0.2 1.5,0.1 2.8,0.6 2.3,0.7 4,2.7 1.8,2 1.8,5.8 0,1-0.2,2.2-0.2,1.1-0.7,2.2-1.3,3.3-4,6.3-2.6,3-5.5,4.2-0.8,0.4-1.6,0.6-0.7,0.1-1.5,0.1-2.1,0-3.8,-0.6-1.6,-0.6-3,-1.6l-0.8,-0.7-0.5,1q-0.7,1.9-1,3.2-0.2,1.3-0.2,1.9 0,1.2 0.1,2.5 0.1,1.2 0.6,2 0.4,0.5 1,0.8 0.7,0.3 1.7,0.3 0.6,0 1.1,0 0.6,-0.1 1,-0.2 1.8,-0.4 2.9,-1.3 1.2,-1 2.5,-1.7l0.4,-0.2-0.1,-0.3q1.7,-0.9 2.3,-1.1 0.6,-0.3 0.9,-0.5 0.4,-0.4 0.9,-0.4 1.4,-0.2 2.7,0.8 1.4,0.9 1.4,2.3 0,0.6-0.9,1.9-0.8,1.3-2.1,2.6-1.2,1.2-2.5,1.9-0.3,0.1-0.6,0.3-0.3,0.1-0.6,0.3h0.1q-0.9,1.2-1.8,1.2h-0.8q-0.4,0.7-2.6,1.5-2.2,0.9-4.3,0.9zm 5.2,-24.1q0.9,0 1.6,-0.3 0.8,-0.3 1.5,-0.7 2.4,-1.7 3.1,-4.4 0.7,-2.7-0.5,-4.1-0.2,-0.3-0.5,-0.4-0.3,-0.2-0.7,-0.2-1.1,0-2.5,0.7-1.3,0.7-2.6,2-1.3,1.3-2.4,3.1l-1.3,2.1q0.2,-0.1 0.3,-0.1 0.2,-0.1 0.3,-0.1 0.9,0 1.2,0.6 0.3,0.6 0.7,1.2 0.5,0.6 1.8,0.6zm 26.1,20.2q-0.3,0.1-1.3,-0.1-0.9,-0.2-1.9,-0.5-0.9,-0.3-1.1,-0.5-0.4,-0.4-1.1,-1.4-0.7,-1.1-0.8,-2.9 0,-1.8 1.7,-4.3 0.5,-1 1.2,-3 0.7,-2 1.4,-4.2 0.8,-2.3 1.4,-4.1 0.7,-1.8 1,-2.5 0.2,-1.7-0.2,-2.4-0.3,-0.8-1.7,-0.9-1,0-1.6,-0.7-0.5,-0.7-0.5,-2.5 0.2,-1.4 0.7,-2.4 0.6,-1.1 1.6,-1.8 1,-0.5 2.5,-0.7 1.6,-0.2 3.1,-0.1 1.5,0.1 2.1,0.7 0.7,0.4 1.1,1.8 0.5,1.3 0.8,2.7 0.3,1.4 0.4,2.1 1,-0.8 2.2,-2.2 1.3,-1.5 2.6,-2.8 1.6,-1.1 3.8,-2.2 2.2,-1.2 3.2,-1.2 1.1,0 2.7,1.1 1.6,1 2,1.8 1,1.7 1.4,3.6 0.5,1.8-0.6,3.2-1,1.3-2.8,2.6-1.8,1.2-4.5,0.7-0.6,-0.2-1.3,-1.5-0.6,-1.3-0.7,-1.9 0,-0.3-0.9,0.6-0.8,0.8-2,2-1.1,1.2-2.1,2.2-1.7,2.1-3.6,5.7-1.9,3.6-4.5,8.7-1.2,2.5-2,4.8-0.8,2.2-1.7,2.5zm 48.3,5.4q-1.8,-1-2,-2.2-0.1,-1.2 1.4,-4.2 1.5,-3 4.7,-9.3 2.4,-4.5 3.2,-7 0.9,-2.6 1,-3.7 0.1,-1.1 0.1,-1.4-0.2,-0.9 0.2,-1.4 0.4,-0.6 1.3,-1 0.5,-0.5 2.3,-1.8 1.8,-1.3 2.8,-3.1 0.9,-2.1 2,-4.3 1.2,-2.2 3.1,-5.5 1.9,-3.4 5.1,-8.8 2,-3.5 4.7,-7.9 2.8,-4.4 5.5,-8 1.1,-1.4 2.3,-2.2 1.2,-0.8 2.1,-0.8 2.2,0 4.4,1.2 2.2,1.1 3.9,2.8 1.7,1.7 2.3,3.2 0.5,0.8 0.4,3.4-0.1,2.6-0.4,6.3-0.3,3.7-0.7,7.9-0.3,4.1-0.9,9.7-0.6,5.6-1.2,11.7-0.5,6.1-0.8,11.8-0.3,5.6 0,9.8 0.1,0.9 0,1.7-0.1,0.8-0.1,1.3-0.6,0.6-2.6,0.5-2,0-3.9,-0.6-1.9,-0.6-2.1,-1.5-0.3,-0.3-0.4,-0.5-0.1,-0.2 0,-1.9 0.1,-1.8 0.3,-6.5l0.5,-15.3-1.3,0.1q-0.9,0-3.3,0.2-2.3,0.2-5.1,0.6-2.7,0.3-5,0.7-2.3,0.3-3.2,0.6-0.9,0-2.2,1.2-1.2,1.2-2.3,3.1-0.4,1.4-1.5,3-1,1.5-1,2-0.7,0.5-1.2,1.2-0.4,0.7-0.4,0.7 0,0.6-0.9,3-0.8,2.3-2.2,5.2-1.3,2.8-2.7,4.9l-2.7,3.8zm 23.9,-34.4q0,0 1.1,-0.2 1.1,-0.2 2.6,-0.4 1.6,-0.3 2.8,-0.3 2.3,-0.6 3.8,-0.9 1.6,-0.3 2.6,-0.3 1,-0.1 1.6,0.2 0.4,0.5 0.7,0.6 0.4,0.1 0.4,0.1 0.1,-0.2 0.4,-2.1 0.3,-1.9 0.7,-4.7 0.4,-2.8 0.8,-5.8 0.4,-3.1 0.7,-5.7 0.3,-2.7 0.4,-4.2 0.1,-1.9-0.1,-3.4-0.2,-1.6-0.2,-1.6-0.6,0-2.3,2.2-1.6,2.1-3.8,5.7-2.1,3.5-4.2,7.6-1,1.9-1.9,3-0.8,1.1-1.3,1.1-0.2,0.2-1.1,1.6-0.8,1.3-1.8,3-0.9,1.6-1.6,3-0.6,1.3-0.3,1.5zm 36.5,26q0,-0.8-0.2,-1.5-0.2,-0.7 0.2,-1.1l0.8,0.2q-0.4,0.1-1.6,0.1-1.1,-0.1-2.1,-0.3-0.9,-0.3-1,-0.5 0.1,-1.7 0.2,-2.6 0.2,-0.9 0.5,-1.5 0,-0.9 0.6,-2.3 0.6,-1.4 1,-2.9 0.4,-1.7 1,-5.1 0.7,-3.4 2,-6.5 0.8,-2.6 2,-6.5 1.2,-4 2.3,-6.6 1.2,-4.6 2.2,-7.4 1.1,-2.9 2.2,-5.2 1.2,-2.4 2.6,-5.4 0.4,-0.8 0.8,-2 0.4,-1.3 0.7,-2.2 0.9,-1.6 2.5,-2 1.7,-0.4 2.9,0.8 1.1,1.1 1.7,2 0.6,0.8 0.3,2.7-0.2,1.8-1.9,6-0.7,1-1.6,3.4-0.8,2.3-1.5,4.1-1.5,3.5-2.4,6-0.9,2.5-1.7,5.1-0.7,2.8-1.8,5.5-1.1,2.6-2.1,5.7l-1.6,0.5q0.7,-0.9 1.7,-2.1 1.1,-1.2 2,-2.2 1,-1 1.3,-1.3 2.7,-2.3 6,-4 3.3,-1.7 6.2,-2.4 3,-0.8 4.5,-0.2 1.8,0.6 3.5,2.6 1.7,1.9 2.3,4.8 0.8,1.6-0.2,4.2-0.9,2.6-2.8,6.1-1.7,3.1-3.9,6-2.2,2.8-4.2,4.7-0.7,0.4-1.8,1.4-1,0.9-1.8,1.8-2.1,1.9-5.2,2.8-3,0.8-6.1,0.8-3.1,-0.1-5.5,-1-2.3,-0.9-3,-2.5zm 3,-4.2q0.5,0.1 1,0.2 0.5,0 1.1,0 2.2,-0.3 3.5,-0.2 1.4,0 2.7,-0.3 1.4,-0.3 3.2,-1.4 2.6,-2 4.3,-4.3 1.8,-2.3 3.7,-4.7 1.7,-2.2 2.7,-4.4 1,-2.3 1,-4 0,-0.9-0.5,-0.9-0.2,0-1.8,0.6-1.6,0.5-3.3,1.3-1.6,0.7-2.1,1.2 0,0.4-0.6,0.7-0.6,0.2-0.6,0.2-3.1,2.3-4.6,3.6-1.4,1.2-2.6,2.7-0.7,1-1.1,1.5-0.4,0.4-0.7,0.8-0.3,0.3-0.9,1.2-0.6,0.9-1.8,2.8-0.7,1.3-1.4,2.5-0.7,1.2-1.2,1.4zm 43,5.8q-1.9,-1.7-3.3,-3.5-1.4,-1.9-1.9,-5.8-0.2,-1.8 0.4,-5 0.6,-3.2 1.8,-6.7 1.2,-3.6 2.6,-6.6 1.4,-3 2.8,-4.4 1.2,-1.5 3,-2.4 1.9,-0.9 3.9,0 1.1,1.3 1.1,3.6 0.1,2.2-1.1,4.1-2,2.7-3.5,6.8-1.4,4-1.9,7.2-0.7,2.3-0.6,3.6 0.1,1.2 1.4,1.5 1.9,0.5 3.9,-1.1 2.1,-1.6 4,-4.7 2,-3.1 3.5,-7.1 0.6,-1.4 0.9,-3.3 0.4,-1.9 0.8,-2.8 0.5,-2 1.7,-3.1 1.3,-1.2 2.7,-1.5 1.4,-0.3 2.1,0.3 0.9,0.4 1.9,1.3 1,0.9 0.8,3.2 0,3.7-1.6,6.3-1.6,2.6-2.7,5.5-0.9,2.1-2.9,4.9-2,2.8-4.3,5.1-2.2,2.3-4.1,3.1-2.8,1.8-5.7,2.2-2.9,0.3-5.7,-0.7zm 36.8,2.8q-1.3,0-2.1,-0.5-0.7,-0.5-1.8,-1.4-1.9,-2-3.1,-4.3-1.1,-2.3-0.8,-4 0.3,-0.8 0.2,-1.5 0,-0.8 0,-0.8-0.5,-0.5-0.3,-0.6 0.2,-0.2 0.4,-0.6 0.6,0 0.4,-1.1-0.2,-0.8 0.6,-3.4 0.9,-2.7 2.4,-5.1 0.6,-1 1.8,-2.6 1.2,-1.7 2.6,-3.3 1.5,-1.7 2.7,-2.7 2.5,-2.1 4.6,-3.4 2.2,-1.3 4.4,-1.8 2.2,-0.5 4.5,-0.5 2.4,0 3.9,1.6 2.3,1 3.2,2.7 1,1.7 1.3,4.4 0.3,3-0.6,7.4-0.9,4.3-4.9,10-2.5,3.6-4.9,5.6-2.4,2-5.3,3.7-2.1,1.4-4.5,1.7-2.4,0.3-4.7,0.5zm 10.2,-12.2q2.2,-1.9 3.1,-4.2 1,-2.3 2.1,-5.4 0.4,-0.6 0.5,-2 0.2,-1.4 0.1,-2.7-0.1,-1.4-0.7,-1.6-0.9,-0.7-1.8,-0.3-0.9,0.3-2.3,1.3-3,2.5-5.6,5.8-2.5,3.2-3.5,7.9-0.3,2.5 0.5,3.8 0.9,1.2 2.8,0.7 2,-0.6 4.8,-3.3zm 65.8,10.5q-0.7,-0.2-2.2,-1.3-1.5,-1.1-2.7,-3.3-1.1,-2.2-1,-5.7 0.1,-3 0.4,-4.2 0.4,-1.3-0.3,-1.4-0.5,-0.1-2,0.9-1.5,1-3.9,3.2-2.4,2.2-5.8,5.8-1.2,1-2.7,2.5-1.4,1.4-2.9,2.1-1.4,0.7-2.5,-0.3l-1,-0.9q-0.7,-0.6-1.2,-1.6-0.5,-1-0.3,-1.7l2.8,-7.8q1.2,-2.6 1.6,-3.8 0.5,-1.2 0.4,-1.5 0,-0.3-0.5,-0.2-0.6,0.1-1.7,1.1-1.1,0.9-1.5,1.5-0.4,0-1.1,0.8-0.6,0.8-1.2,1.4-0.6,0.6-2.1,2.3-1.5,1.6-3.2,3.4-1.3,1.2-3,3.2-1.7,2-3,3.6-1.3,1.6-1.6,1.6-1.8,-0.1-3.3,-1.2-1.4,-1.1-1.9,-2.7-0.6,-1.1-0.1,-4 0.5,-3 1.9,-9.5 0.4,-1.5 0.7,-2.6 0.4,-1.1 0.8,-2.2 0.4,-1.1 0.9,-2.5 0.6,-1.4 1.5,-3.4 0.5,-1.4 0.4,-2.6-0.1,-1.3-0.2,-2.1 0,-1.5 0.9,-2.4 1,-0.9 2.2,-1.2 1.2,-0.4 1.9,-0.2 2.8,0.3 3.8,2 1,1.7 1.1,3.3 0.1,1.5-0.4,2.7-0.5,1.2-0.8,2l-1.1,2.7q-1,2.3-1.5,3.4-0.4,1-0.5,1.4 0,0.3 0,0.6 0.1,0.3 0.9,-0.3 0.8,-0.6 1.9,-1.6 1.2,-1.1 2.2,-1.9 1.8,-1.5 3.8,-3 2.1,-1.6 4.1,-2.8 2,-1.2 3.3,-1.6 1.7,0.3 3.1,1.7 1.5,1.4 1.9,2.4 0.5,1.5 0.1,2.7-0.3,1.2-0.5,2.2-0.1,0.4-0.4,1.5-0.3,1.1-0.6,2.1-0.3,0.9-0.3,0.9 0,0 0.6,-0.6 0.6,-0.6 1.6,-1.4 1,-0.9 2,-1.6 5,-3.8 7.9,-4.8 3,-1.1 5.1,1.7 1.2,1.1 1.5,3 0.4,1.9 0.4,5.1 0.1,1.3 0.2,2.9 0.2,1.6 0.4,2.8 0.3,1.2 0.5,1.5 0.3,0.4 1.1,0.8 0.8,0.3 1.5,0.5 1.4,0.7 1.5,2.6 0.2,1.8-1.4,2.8-1.5,0.9-3.2,1.1-1.6,0.2-3.3,0.1zm 19.2,1q-0.8,0.2-2.1,0.2-1.3,-0.1-2.3,-0.3-0.9,-0.3-0.9,-0.6 0,-0.5-0.5,-0.5 0,0-1.1,-0.8-1.1,-0.9-2,-1.3-0.9,-1.4-1.2,-3.2-0.2,-1.9 1.2,-6.6 0.1,-3.2 1.8,-6.7 1.7,-3.6 4.3,-7 2.6,-3.4 5.4,-6 2.8,-2.7 5,-4 1.4,-1.4 3.7,-1.5 2.4,-0.1 4.2,0.9 1,0.5 2.2,2 1.2,1.5 2.3,3.2 1.1,1.6 1.7,2.9 0.3,1.1 0.5,2 0.3,0.8 0.4,2 0.1,1.2-0.2,3.6-0.5,1.8-0.9,3.7-0.3,1.8-0.3,3.7-0.2,1.9 0.4,2.7 0.7,0.8 2,0.1 1.2,-0.6 2.5,-0.1 1.3,0.4 1.8,1.6 0.6,1.1-0.3,2.9-0.6,1.3-1.9,2.5-1.3,1.2-2.9,2-1.6,0.7-3.1,0.7-1.1,0-2.2,-0.8-1.1,-0.9-2,-2.4-0.9,-1.5-1.5,-3.3l-0.6,-2.3-3.6,3.3q-1.3,1.4-2.6,2.6-1.2,1.1-1.5,1.6-0.5,0.9-2,1.6-1.4,0.7-3.7,1.6zm 2.7,-9.6q1.7,-1 2.9,-2.4 1.3,-1.4 2.5,-3.1 1.2,-1.8 2.6,-3.8 1.7,-2.3 2.4,-3.7 0.8,-1.4 1.2,-3-0.4,-1.1-1.1,-2.3-0.7,-1.3-1.4,-1.4-1.4,0-3.4,1.7-1.9,1.7-4.2,4.9-0.4,0.5-1,1.6-0.6,1.1-1.2,2.1-0.5,0.9-0.7,1.2-0.3,0.4-0.9,1.9-0.5,1.4-0.9,2.9-0.4,1.4-0.4,2 0,0.6 0.1,1.3 0.2,0.7 1,0.9 0.8,0.2 2.5,-0.8zm 37.4,8.9q-0.3,0.1-1.3,-0.1-0.9,-0.2-1.9,-0.5-0.9,-0.3-1.1,-0.5-0.4,-0.4-1.1,-1.4-0.7,-1.1-0.8,-2.9 0,-1.8 1.7,-4.3 0.5,-1 1.2,-3 0.7,-2 1.4,-4.2 0.8,-2.3 1.4,-4.1 0.7,-1.8 1,-2.5 0.2,-1.7-0.2,-2.4-0.3,-0.8-1.7,-0.9-1,0-1.6,-0.7-0.5,-0.7-0.5,-2.5 0.2,-1.4 0.7,-2.4 0.6,-1.1 1.6,-1.8 1,-0.5 2.5,-0.7 1.6,-0.2 3.1,-0.1 1.5,0.1 2.1,0.7 0.7,0.4 1.1,1.8 0.5,1.3 0.8,2.7 0.3,1.4 0.4,2.1 1,-0.8 2.2,-2.2 1.3,-1.5 2.6,-2.8 1.6,-1.1 3.8,-2.2 2.2,-1.2 3.2,-1.2 1.1,0 2.7,1.1 1.6,1 2,1.8 1,1.7 1.4,3.6 0.5,1.8-0.6,3.2-1,1.3-2.8,2.6-1.8,1.2-4.5,0.7-0.6,-0.2-1.3,-1.5-0.6,-1.3-0.7,-1.9 0,-0.3-0.9,0.6-0.8,0.8-2,2-1.1,1.2-2.1,2.2-1.7,2.1-3.6,5.7-1.9,3.6-4.5,8.7-1.2,2.5-2,4.8-0.8,2.2-1.7,2.5 z"/>
+<path d="M78 242 Q270 218 569 225 Q585 226 587 227 Q330 225 78 242Z" stroke="#ffcf69" stroke-width="1.6" fill="#ffcf69"/>
+<path d="M137 241 Q270 231 396 231" stroke="#ffcf69" stroke-width="1.4" />
+<text x="72" y="304" fill="#eef8ff" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing=".2">Computer Science &amp; Engineering</text>
+<g opacity=".48" stroke-dasharray="16 6 2 6">
+<path d="M624 157H889M748 34V310M646 96H870M635 247H848" stroke="#9cd4fa" stroke-width="1" />
+<ellipse cx="744" cy="152" rx="104" ry="104" fill="none" stroke="#9cd4fa" stroke-width="1" />
+<path d="M896 233L1242 161M934 129L934 308M1182 86V260" stroke="#9cd4fa" stroke-width="1" />
+</g>
+<g transform="translate(640 50)">
+<g opacity=".66">
+<path d="M36 240Q55 199 40 174C14 144 0 112 13 71C27 22 69 3 119 5C167 6 201 30 208 78L210 99Q201 109 211 124L229 149Q232 153 227 155L210 161Q206 163 209 170L210 176L202 181L207 186L201 193Q197 197 199 205Q202 220 186 220L146 213Q132 217 129 252" stroke="#9cd4fa" stroke-width="2.3" />
+<path d="M209 99Q199 97 180 104M205 116l-11 5 10 1M207 179l-16 1M146 213Q121 207 107 191M103 152C108 129 90 118 78 127C65 140 77 151 83 162C90 173 98 168 100 158" stroke="#9cd4fa" stroke-width="1.6" />
+<path d="M80 141Q84 127 94 137L90 143Q98 144 93 151M182 112l10 5M187 110l9 5" stroke="#9cd4fa" stroke-width="1.35" />
+<path d="M123 216l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M127 217.5l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M131 219l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M135 220.5l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M139 222l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M143 223.5l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M147 225l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+<path d="M151 226.5l-7 -11" stroke="#9cd4fa" stroke-width="1" />
+</g>
+<path d="M89 109 Q95 31 110 0 Q120 -8 131 -3 Q122 38 119 113" stroke="#eef8ff" stroke-width="3.2" class="k0"/>
+<path d="M97 98Q103 23 117 -1M104 25Q113 20 125 23" stroke="#9cd4fa" stroke-width="1.8" class="k1"/>
+<path d="M99 110 Q86 48 55 36" stroke="#eef8ff" stroke-width="7.3" class="k2"/>
+<path d="M99 110 Q86 48 55 36" stroke="#103364" stroke-width="2.8" class="k3"/>
+<g class="k4">
+<g transform="translate(55 36) rotate(-24)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<path d="M101 118 Q58 63 17 84" stroke="#eef8ff" stroke-width="7.3" class="k5"/>
+<path d="M101 118 Q58 63 17 84" stroke="#103364" stroke-width="2.8" class="k6"/>
+<g class="k7">
+<g transform="translate(17 84) rotate(8)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<path d="M101 128 Q50 110 24 136" stroke="#eef8ff" stroke-width="7.3" class="k8"/>
+<path d="M101 128 Q50 110 24 136" stroke="#103364" stroke-width="2.8" class="k9"/>
+<g class="k10">
+<g transform="translate(24 136) rotate(-17)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<path d="M105 132 Q75 152 67 188" stroke="#eef8ff" stroke-width="7.3" class="k11"/>
+<path d="M105 132 Q75 152 67 188" stroke="#103364" stroke-width="2.8" class="k12"/>
+<g class="k13">
+<g transform="translate(67 188) rotate(20)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<path d="M112 106 Q146 74 158 31" stroke="#eef8ff" stroke-width="7.3" class="k14"/>
+<path d="M112 106 Q146 74 158 31" stroke="#103364" stroke-width="2.8" class="k15"/>
+<g class="k16">
+<g transform="translate(158 31) rotate(22)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<path d="M116 115 Q161 104 195 66" stroke="#eef8ff" stroke-width="7.3" class="k17"/>
+<path d="M116 115 Q161 104 195 66" stroke="#103364" stroke-width="2.8" class="k18"/>
+<g class="k19">
+<g transform="translate(195 66) rotate(18)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<path d="M117 130 Q148 135 169 114" stroke="#eef8ff" stroke-width="7.3" class="k20"/>
+<path d="M117 130 Q148 135 169 114" stroke="#103364" stroke-width="2.8" class="k21"/>
+<g class="k22">
+<g transform="translate(169 114) rotate(-32)">
+<ellipse cx="-3" cy="3" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.1" />
+<ellipse cx="0" cy="0" rx="12" ry="11" fill="#103364" stroke="#eef8ff" stroke-width="2.2" />
+<ellipse cx="0" cy="0" rx="7" ry="6.8" fill="none" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="0" cy="0" rx="3.2" ry="3.2" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+</g>
+<g class="k23">
+<g transform="translate(91 91) rotate(-10 18 36)">
+<rect x="-5" y="2" width="36" height="76" rx="17" stroke="#eef8ff" stroke-width="2" fill="#103364"/><rect width="36" height="76" rx="17" stroke="#eef8ff" stroke-width="3" fill="#103364"/>
+<path d="M6 54V17Q7 5 19 5 M30 47V55Q29 69 19 70" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="18" cy="18" rx="5" ry="5" fill="none" stroke="#9cd4fa" stroke-width="1.5" />
+<path d="M17 33v16" stroke="#ffcf69" stroke-width="3" />
+<path d="M13 55h9" stroke="#9cd4fa" stroke-width="1.25" />
+<path d="M13 59h9" stroke="#9cd4fa" stroke-width="1.25" />
+<path d="M13 63h9" stroke="#9cd4fa" stroke-width="1.25" />
+</g>
+</g>
+</g>
+<g transform="matrix(1 -.206 0 1 910 192)">
+<path d="M5 1L31 -15Q37 -18 45 -18H262Q276 -18 276 -4V42Q276 53 266 59L247 72" stroke="#eef8ff" stroke-width="2.8" class="k24"/>
+<path d="M14 0H238Q252 0 252 14V64Q252 78 238 78H14Q0 78 0 64V14Q0 0 14 0" stroke="#eef8ff" stroke-width="3.4" class="k25"/>
+<path d="M13 5H238Q247 5 247 14V64Q247 73 238 73H13Q5 73 5 64V14Q5 5 13 5" stroke="#9cd4fa" stroke-width="1.65" class="k26"/>
+<g class="k27">
+<path d="M245 2l25-17M252 15l24-14M252 61l24-16" stroke="#9cd4fa" stroke-width="1.3" />
+<path d="M15 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M21 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M27 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M33 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M39 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M45 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M51 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M57 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M63 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M69 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M75 -2l24 -14" stroke="#9cd4fa" stroke-width="1.1" />
+<path d="M254 21l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 26l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 31l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 36l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 41l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 46l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 51l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<path d="M254 56l19-13" stroke="#9cd4fa" stroke-width="1.15" />
+<ellipse cx="146" cy="-9" rx="8" ry="3" fill="none" stroke="#eef8ff" stroke-width="1.6" />
+<ellipse cx="146" cy="-8" rx="4" ry="1" fill="none" stroke="#9cd4fa" stroke-width="1" />
+</g>
+<path d="M6 39a16 16 0 1 1 32 0a16 16 0 1 1 -32 0" stroke="#eef8ff" stroke-width="2.8" class="k28"/>
+<g class="k29">
+<ellipse cx="22" cy="39" rx="12" ry="12" fill="#103364" stroke="#9cd4fa" stroke-width="1.5" />
+<ellipse cx="22" cy="39" rx="8" ry="8" fill="none" stroke="#eef8ff" stroke-width="2" />
+<ellipse cx="22" cy="39" rx="5.76" ry="5.76" fill="#071c41" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="20.24" cy="36.44" rx="1.664" ry="1.664" fill="#eef8ff" stroke="#eef8ff" stroke-width="1" />
+</g>
+<path d="M100 39a26 26 0 1 1 52 0a26 26 0 1 1 -52 0" stroke="#eef8ff" stroke-width="2.8" class="k30"/>
+<g class="k31">
+<ellipse cx="126" cy="39" rx="22" ry="22" fill="#103364" stroke="#9cd4fa" stroke-width="1.5" />
+<ellipse cx="126" cy="39" rx="18" ry="18" fill="none" stroke="#eef8ff" stroke-width="2" />
+<ellipse cx="126" cy="39" rx="9.36" ry="9.36" fill="#071c41" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="123.14" cy="34.84" rx="2.7039999999999997" ry="2.7039999999999997" fill="#eef8ff" stroke="#eef8ff" stroke-width="1" />
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(0 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(15 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(30 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(45 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(60 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(75 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(90 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(105 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(120 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(135 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(150 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(165 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(180 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(195 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(210 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(225 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(240 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(255 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(270 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(285 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(300 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(315 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(330 126 39)"/>
+<path d="M126 18v3" stroke="#9cd4fa" stroke-width="1.2" transform="rotate(345 126 39)"/>
+</g>
+<path d="M214 39a16 16 0 1 1 32 0a16 16 0 1 1 -32 0" stroke="#eef8ff" stroke-width="2.8" class="k32"/>
+<g class="k33">
+<ellipse cx="230" cy="39" rx="12" ry="12" fill="#103364" stroke="#9cd4fa" stroke-width="1.5" />
+<ellipse cx="230" cy="39" rx="8" ry="8" fill="none" stroke="#eef8ff" stroke-width="2" />
+<ellipse cx="230" cy="39" rx="5.76" ry="5.76" fill="#071c41" stroke="#9cd4fa" stroke-width="1.6" />
+<ellipse cx="228.24" cy="36.44" rx="1.664" ry="1.664" fill="#eef8ff" stroke="#eef8ff" stroke-width="1" />
+</g>
+<g class="k34">
+<path d="M51 14h29M51 19h14M162 61h30M162 65h21" stroke="#9cd4fa" stroke-width="1.8" />
+<ellipse cx="186" cy="31" rx="3" ry="3" fill="#ffcf69" stroke="#ffcf69" stroke-width="1" />
+</g>
+<path d="M22 61V115M230 61V115" stroke="#9cd4fa" stroke-width="1.4" class="k35"/>
+<path d="M22 108H230" stroke="#9cd4fa" stroke-width="1.7" class="k36"/>
+<g class="k37">
+<path d="M22 108l10 -4v8zM230 108l-10 -4v8z" stroke="#9cd4fa" stroke-width="1" fill="#9cd4fa"/>
+<rect x="78" y="93" width="96" height="29" fill="#103465"/>
+<text x="88" y="116" fill="#eef8ff" font-family="Consolas, Liberation Mono, monospace" font-size="23" letter-spacing="1">75 mm</text>
+</g>
+</g>
+<path d="M699 311Q666 307 655 262Q653 254 662 249" stroke="#ffcf69" stroke-width="2.7" class="k38"/>
+<path d="M650 250l13-2 -3 14" stroke="#ffcf69" stroke-width="2.8" class="k39"/>
+<path d="M985 88Q956 91 958 139" stroke="#ffcf69" stroke-width="2.7" class="k40"/>
+<path d="M950 129l8 11 8-14" stroke="#ffcf69" stroke-width="2.7" class="k41"/>
+<g transform="translate(699 331) rotate(3)">
+<g class="k42">
+<clipPath id="wipeeeg"><rect class="wipeeeg" x="0" y="-50" width="197" height="68"/></clipPath>
+<g clip-path="url(#wipeeeg)">
+<path transform="scale(1.04)" fill="#ffcf69" d="M 9.56,1.56Q8.32,1.48 7.08,0.64 5.84,-0.16 4.8,-0.88 4.12,-1.56 3.76,-2.32 3.4,-3.12 3.16,-4.4q-0.16,-0.76 0,-2 0.16,-1.24 0.52,-2.48 0.36,-1.28 0.68,-2 0.48,-1.12 1.2,-2.4 0.76,-1.32 1.48,-2.48 0.76,-1.2 1.2,-1.92 0.28,-0.28 0.24,-0.28 0,-0.04 0,-0.04 0,-0.2 0.4,-1 0.44,-0.84 0.76,-1.48 0.6,-0.64 0.68,-1.04 0.08,-0.4-0.12,-0.64-0.08,-0.16 0.32,-0.68 0.44,-0.52 1.2,-1.16 0.76,-0.68 1.68,-1.2 0.96,-0.76 1.84,-0.8 0.92,-0.08 1.08,0.36 0,0.12 0.44,0.08 0.48,-0.08 1.08,-0.2 0.64,-0.16 1.12,-0.24 0.2,-0.24 0.92,-0.36 0.76,-0.16 1.76,-0.28 0.52,0.04 1.16,0.04 0.64,-0.04 1.12,-0.08 0.52,-0.04 0.52,-0.04 0.28,-0.08 0.8,0.36 0.56,0.4 0.88,1.12 0.28,0.72-0.48,1.24-0.76,0.52-2.4,0.72-1.2,0.16-1.88,0.28-0.64,0.08-1.4,0.24-0.72,0.12-2.12,0.44-1,0.2-1.68,0.32-0.68,0.12-1.2,0.48-0.48,0.36-1.08,1.28-0.28,0.2-0.72,1.04-0.44,0.84-0.88,1.68-1.12,1.56-1.68,2.32-0.52,0.72-0.36,0.92 0,0 0.56,0.12 0.56,0.12 0.72,0.12 0.4,-0.2 0.96,-0.28 0.6,-0.08 0.96,-0.16 2.48,-0.64 3.64,-0.92 1.2,-0.32 1.68,-0.44 0.52,-0.12 0.92,-0.16 0.56,-0.44 1.12,0.08 0.6,0.48 0.84,1.16 0.28,0.8 0,1.24-0.28,0.44-1.24,0.72-0.92,0.28-2.64,0.68-1.72,0.36-4.32,1.08-2.2,0.64-3.56,0.76-1.36,0.12-1.28,-0.68-0.28,-0.16-0.64,0.32-0.32,0.44-0.6,1.24-0.28,0.8-0.52,1.72-0.2,0.92-0.24,1.72-0.04,0.8 0.12,1.24 0.32,0.92 1,1.6 0.72,0.64 2.08,1.04 0.8,0.04 1.56,0.12 0.76,0.08 1.72,-0.32 2.36,-0.4 3.28,-0.84 0.92,-0.44 1.12,-0.6 0.32,-0.16 0.4,-0.32 0.12,-0.16 0.32,-0.16-0.12,0.2 0.08,0 0.2,-0.2 0.64,-0.56 0.84,-0.72 1.68,-0.88 0.84,-0.16 1.4,0 0.56,0.12 0.6,0.32 0.24,0.4-0.24,1.28-0.48,0.84-1.48,1.8-0.96,0.96-2.28,1.72Q16.48,0.6 14,1.04 11.52,1.52 9.56,1.56ZM 33.52,2q-1.6,0-2.88,-0.2-1.24,-0.16-2.28,-0.96-1.24,-0.92-1.76,-2.64-0.48,-1.76 0.28,-4.6 0.2,-1 0.44,-1.76 0.28,-0.76 0.48,-0.76 0.04,-0.2 0.12,-0.56 0.08,-0.4 0.16,-0.92 0.2,-0.72 0.28,-1.04 0.08,-0.36 0.32,-0.6 0.12,-0.08 0.28,-0.52 0.16,-0.48 0.2,-0.56 0,0 0.04,-0.28 0.04,-0.32 0.2,-0.72 0.6,-1 0.6,-1.32 0.08,-0.16 0.32,-0.48 0.28,-0.32 0.44,-0.84 1.2,-2.12 1.96,-3.48 0.76,-1.4 0.92,-2.16 0.2,-0.44 0.36,-1.04 0.2,-0.64 0.48,-0.96-0.08,-0.2 0.44,-0.44 0.56,-0.24 1.44,-0.52 0.88,-0.28 1.88,-0.48 1,-0.2 1.84,-0.24 0.24,-0.16 1.04,-0.24 0.84,-0.08 1.92,-0.08 1.08,0 2,0.08 0.88,0 1.4,0.24 0.52,0.24 1.04,0.48 0.2,0.2 0.56,0.56 0.36,0.36 0.44,0.76 0.12,0.4-0.52,0.72-0.12,0.12-1.32,0.2-1.2,0.08-2.52,0.08-1.48,0-2.56,0.24-1.08,0.24-1.52,0.24-0.56,0.16-1.32,0.2-0.76,0.04-0.76,0.04-0.08,0-0.4,0.48-0.32,0.44-0.72,1.08-0.36,0.6-0.68,1.12-0.28,0.52-0.28,0.64 0,0.4-0.32,0.88-0.32,0.48-0.76,1.12-0.4,0.52-0.52,1.12-0.12,0.56 0.24,0.72 0.64,-0.12 1.76,-0.24 1.16,-0.12 2.28,-0.2 1.12,-0.12 1.72,-0.12 0.68,-0.2 1.12,-0.08 0.44,0.12 0.64,0.24 0.48,0.08 0.56,0.48 0.12,0.4 0,0.8-0.12,0.4-0.4,0.52-0.24,0.24-1.2,0.56-0.96,0.32-2.28,0.64-1.28,0.32-2.6,0.6-1.28,0.24-2.24,0.4-0.92,0.16-1.08,0.12-0.24,-0.56-0.56,0.04-0.28,0.56-0.68,2.32-0.44,1-0.68,1.52-0.2,0.48-0.32,1.08-0.12,0.56-0.36,1.8-0.28,1.08 0.04,1.96 0.36,0.84 1.64,1.44 0.8,0.16 1.84,0.12 1.04,-0.04 2.76,-0.48 0.72,-0.44 1.44,-0.8 0.72,-0.4 1,-0.56 0.2,0 0.6,-0.16 0.44,-0.2 0.6,-0.2 0.32,-0.44 0.8,-0.44 0.08,0 0.44,0.36 0.4,0.36 0.76,0.92 0.36,0.56 0.36,1.16 0,0.4-1.36,1.04-1.32,0.64-3.32,1.44-1,0.44-1.64,0.68-0.6,0.24-1.16,0.32-0.56,0.12-1.48,0.12zM 49.2,1.84q-1.08,-0.8-1.68,-2.28-0.56,-1.52-0.52,-2.8-0.04,-2.48 0.4,-5.12 0.48,-2.64 1.24,-4.92 0.52,-1.44 1.12,-2.92 0.6,-1.48 1.24,-2.8 0.64,-1.36 1.24,-2.28 1.24,-2.12 2.52,-3.4 1.32,-1.28 2,-1.68 1.12,-0.56 2.68,-0.84 1.56,-0.32 3.04,0 1.04,0.28 2.04,0.8 1.04,0.52 1.8,1.28 0.44,0.4 0.68,0.84 0.24,0.44 0.24,0.92 0,0.6-0.56,1.16-0.56,0.56-1.24,0.76-0.68,0.2-1.04,-0.24-0.52,-0.8-1,-1.2-0.48,-0.44-1,-0.64-0.44,-0.28-1.2,-0.28-0.72,0-1.56,0.28-0.84,0.24-1.6,0.88-0.28,0.24-0.76,0.68-0.44,0.44-0.96,1.08-0.48,0.6-0.88,1.32-1.12,1.84-1.92,3.76-0.76,1.88-1.36,4.12-0.28,0.92-0.6,2.28-0.32,1.32-0.6,2.64-0.24,1.32-0.32,2.32-0.12,1.4 0.08,2.2 0.2,0.8 0.84,1.08 0.64,0.24 1.8,-0.04 1.04,-0.24 2.08,-0.8 1.08,-0.6 2.08,-1.48 1,-0.92 1.8,-2.16 0.72,-1.36 1.16,-2.48 0.48,-1.12 0.48,-1.76 0.04,-0.68-0.68,-0.64-1.64,0.04-2.64,-0.12-0.96,-0.16-1.32,-0.8-0.52,-0.12-0.56,-0.88 0,-0.76 0.76,-1.24 0.68,-0.36 1.88,-0.44 1.2,-0.08 2.44,0.08 1.28,0.12 2.04,0.56 0.88,0.44 1.2,1.32 0.36,0.84 0.36,1.8 0.04,0.96-0.12,1.8-0.36,1.4-1,2.72-0.6,1.32-1.64,2.68-0.6,0.84-1.64,1.76-1.04,0.92-2.2,1.64-1.12,0.76-2.12,1.2-1.6,0.72-3.36,1.04-1.72,0.32-3.16,-0.76zm 28.64,-3.36q-0.28,0.04-0.64,-0.2-0.32,-0.28-0.6,-0.48-0.4,-0.48-0.56,-0.84-0.16,-0.36-0.16,-0.8 0,-0.44 0.08,-1.04 0.2,-0.64 0.48,-1.72 0.28,-1.08 0.68,-2.32 0.08,-0.48 0.28,-1.12 0.24,-0.68 0.48,-1.28 0.24,-0.64 0.36,-0.96 0.28,-1 0.56,-1.92 0.32,-0.92 0.76,-2.12 0.44,-1.2 1.08,-3.04 0.88,-2.4 1.32,-3.6 0.44,-1.2 0.64,-1.72 0.2,-0.52 0.28,-0.84 0,-0.32 0.44,-0.6 0.48,-0.32 0.84,-0.32 0.56,0.04 1.08,0.68 0.52,0.6 0.72,1.48 0.2,0.84-0.28,1.64-0.64,1.44-1.28,3.24-0.6,1.76-1.2,3.52-0.6,1.76-1.2,3.24-0.04,0.2-0.28,0.68-0.2,0.48-0.36,0.8-0.16,0.32-0.32,0.6-0.12,0.28-0.12,0.28-0.04,0.24-0.16,0.68-0.12,0.44-0.24,0.76-0.04,0.2-0.12,0.52-0.08,0.32-0.12,0.64 0.2,-0.24 0.56,-0.56 0.36,-0.36 0.92,-0.88 0.64,-0.56 1.12,-0.96 0.48,-0.4 0.96,-0.72 0.44,-0.32 0.8,-0.6 0.4,-0.28 0.4,-0.28 0.08,-0.12 0.16,-0.28 0.12,-0.16 0.24,-0.2 0.08,-0.08 0.28,-0.2 0.2,-0.16 0.4,-0.32 0.36,-0.24 0.76,-0.4 0.4,-0.16 0.84,-0.24 0.44,-0.08 0.84,-0.08 0.48,0 1,0.4 0.52,0.36 0.96,1.04 0.4,0.52 0.48,1.24 0.12,0.68 0.04,1.84 0,0.32-0.2,1.2-0.16,0.88-0.24,1.32l-0.36,1.36h0.32q0.44,-0.16 0.84,-0.04 0.44,0.12 0.44,0.12 0.2,0.12 0.36,0.28 0.2,0.16 0.36,0.24 0.24,0.32-0.08,0.92-0.32,0.6-0.72,0.84-0.96,0.64-1.72,0.8-0.72,0.16-1.52,-0.28-0.76,-0.52-1.04,-1.24-0.24,-0.72-0.2,-1.96 0.16,-1.76 0.2,-2.52 0.04,-0.8-0.4,-0.8-0.48,0-1.32,0.48-0.8,0.44-1.8,1.24-1,0.76-2,1.72-0.96,0.92-1.72,1.88-0.48,0.6-1.04,1.2-0.56,0.56-1.36,0.6zm 25.08,0.72q-1.2,0.68-2.56,0.8-1.32,0.08-2.48,-0.36-1.16,-0.48-1.88,-1.4-0.4,-0.52-0.76,-1.64-0.36,-1.16-0.12,-3.12 0.24,-1.84 1.12,-3.72 0.92,-1.88 2.24,-3.32 1.32,-1.44 2.88,-1.96 0.56,-0.2 1.12,-0.28 0.6,-0.12 1.56,-0.04 0.92,0.12 1.64,0.48 0.72,0.32 1.04,0.72 0.64,0.64 0.84,1.24 0.2,0.6 0.16,1.16-0.2,1.28-1.16,2.76-0.92,1.48-2.6,2.2-0.68,0.28-1.6,0.36-0.92,0.08-2.52,-0.24-0.96,-0.2-1.28,0.2-0.28,0.4-0.24,1.56 0.08,0.72 0.32,1.28 0.28,0.52 1,0.72 0.92,0.16 1.32,0.04 0.4,-0.16 1,-0.44 0.32,-0.2 0.6,-0.44 0.32,-0.24 0.6,-0.48 0.32,-0.24 0.52,-0.36 0.2,-0.16 0.4,-0.2 0.2,-0.04 0.4,-0.04 0.44,0.04 0.84,0.48 0.4,0.44 0.52,0.84 0,0.32-0.4,0.92-0.4,0.56-1.08,1.2-0.64,0.6-1.44,1.08zm-0.52,-8.92q0.28,-0.12 0.8,-0.56 0.56,-0.44 1,-0.92 0.44,-0.52 0.44,-0.8 0,-0.44-0.6,-0.76-0.56,-0.32-1.48,-0.12-0.32,0.08-0.76,0.44-0.44,0.36-0.88,0.84-0.44,0.44-0.76,0.88-0.32,0.4-0.44,0.64 0.16,0.2 0.64,0.32 0.48,0.12 1.04,0.12 0.6,0 1,-0.08zm 9.72,9.16q-0.32,0.08-0.84,0.08-0.52,-0.04-0.92,-0.12-0.36,-0.12-0.36,-0.24 0,-0.2-0.2,-0.2 0,0-0.44,-0.32-0.44,-0.36-0.8,-0.52-0.36,-0.56-0.48,-1.28-0.08,-0.76 0.48,-2.64 0.04,-1.28 0.72,-2.68 0.68,-1.44 1.72,-2.8 1.04,-1.36 2.16,-2.4 1.12,-1.08 2,-1.6 0.56,-0.56 1.48,-0.6 0.96,-0.04 1.68,0.36 0.4,0.2 0.88,0.8 0.48,0.6 0.92,1.28 0.44,0.64 0.68,1.16 0.12,0.44 0.2,0.8 0.12,0.32 0.16,0.8 0.04,0.48-0.08,1.44-0.2,0.72-0.36,1.48-0.12,0.72-0.12,1.48-0.08,0.76 0.16,1.08 0.28,0.32 0.8,0.04 0.48,-0.24 1,-0.04 0.52,0.16 0.72,0.64 0.24,0.44-0.12,1.16-0.24,0.52-0.76,1-0.52,0.48-1.16,0.8-0.64,0.28-1.24,0.28-0.44,0-0.88,-0.32-0.44,-0.36-0.8,-0.96-0.36,-0.6-0.6,-1.32l-0.24,-0.92-1.44,1.32q-0.52,0.56-1.04,1.04-0.48,0.44-0.6,0.64-0.2,0.36-0.8,0.64-0.56,0.28-1.48,0.64zm 1.08,-3.84q0.68,-0.4 1.16,-0.96 0.52,-0.56 1,-1.24 0.48,-0.72 1.04,-1.52 0.68,-0.92 0.96,-1.48 0.32,-0.56 0.48,-1.2-0.16,-0.44-0.44,-0.92-0.28,-0.52-0.56,-0.56-0.56,0-1.36,0.68-0.76,0.68-1.68,1.96-0.16,0.2-0.4,0.64-0.24,0.44-0.48,0.84-0.2,0.36-0.28,0.48-0.12,0.16-0.36,0.76-0.2,0.56-0.36,1.16-0.16,0.56-0.16,0.8 0,0.24 0.04,0.52 0.08,0.28 0.4,0.36 0.32,0.08 1,-0.32zm 23.24,4.36q-0.6,0.04-1.12,0.04-0.48,0-0.76,-0.16-0.72,-0.6-0.96,-0.96-0.2,-0.36-0.2,-0.8 0.04,-0.56 0.04,-1.12 0,-0.6 0,-0.92-0.16,-0.16-0.64,0.36-0.48,0.52-1.12,1-1.24,1.4-2.2,2.04-0.96,0.6-1.76,0.68-0.8,0.12-1.6,0.04-0.72,-0.08-1.28,-0.72-0.52,-0.64-0.8,-1.56-0.24,-0.92-0.16,-1.8 0.2,-1.64 0.72,-2.96 0.52,-1.36 1.56,-2.84 0.48,-0.64 1.28,-1.4 0.84,-0.76 1.8,-1.4 0.96,-0.68 1.72,-0.96 1.16,-0.52 1.92,-0.48 0.8,0.04 1.56,0.24 0.56,0.28 0.88,0.28 0.36,0 0.52,-0.4 0.24,-0.32 0.36,-0.8 0.12,-0.48 0.4,-0.92l0.88,-2.6q0.44,-1.08 1.04,-2.48 0.6,-1.4 1.36,-3.12 0.92,-1.56 1.56,-1.64 0.68,-0.08 1.4,0.72 0.48,0.48 0.52,1.2 0.08,0.68-0.36,1.6-0.28,0.44-0.6,1.12-0.32,0.64-0.76,1.52-0.44,1.04-0.92,2.08-0.44,1.04-0.92,2.28-0.16,0.64-0.44,1.48-0.24,0.84-0.4,1.52-0.12,0.64-0.28,1.2-0.12,0.52-0.28,0.52-0.32,0.28-0.6,1.2-0.28,0.88-0.48,1.88-0.16,1-0.28,1.64-0.08,0.48-0.12,1.36-0.04,0.84-0.04,1.64 0,0.76 0,1.04 0,0.76-0.12,1.08-0.08,0.28-0.32,0.28zm-9.04,-3.16q0.92,0 1.72,-0.76 0.84,-0.8 1.84,-1.68 0.6,-0.6 1.24,-1.32 0.64,-0.76 1.16,-1.48 0.56,-0.72 0.88,-1.24 0.32,-0.52 0.32,-0.68 0,-0.2-0.32,-0.36-0.28,-0.16-0.68,-0.24-0.4,-0.12-0.72,-0.04-0.96,0.28-1.56,0.84-0.56,0.56-1.64,1.76-1.08,1.32-1.72,2.52-0.64,1.2-0.8,1.96-0.12,0.72 0.28,0.72zm 17.6,3.48q-2.12,0-3.12,-1.36-0.28,-0.64-0.28,-1.28 0.04,-0.68 0.32,-0.96 0.28,-0.32 0.68,0.12 0.52,0.32 1.48,0.32 0.48,0 0.84,0 0.4,-0.04 0.92,-0.08 0.92,-0.08 1.16,-0.56 0.28,-0.48-0.12,-0.8h0.04q-1.08,-0.28-2.12,-0.8-1.04,-0.52-1.76,-1.16-0.72,-0.68-0.84,-1.28-0.32,-1.32 0.16,-2.72 0.48,-1.4 1.4,-2.44 0.36,-0.24 1,-0.68 0.64,-0.48 0.92,-0.52v0.04q0.76,-0.8 1.72,-1.28 0.96,-0.52 2.24,-0.96l0.64,-0.08q0.48,-0.08 0.84,-0.08-0.04,0 0.2,0.08 0.24,0.08 0.4,0.12 0.24,0.12 0.48,0.12 0.56,0.08 1.08,0.6 0.56,0.48 0.88,1.16 0.36,0.64 0.28,1.2-0.12,0.92-0.68,1.84-0.56,0.88-1.2,1 0.08,-0.04-0.16,-0.16-0.24,-0.12-0.44,-0.24l-0.16,0.08q0,0-0.04,-0.12 0,-0.12-0.08,-0.28-0.16,-0.28-0.24,-0.6-0.04,-0.32 0,-0.72 0.08,-0.44 0.04,-0.52-0.04,-0.08-0.48,-0.12-0.52,-0.12-1.32,0.12-0.8,0.2-1.48,0.72-0.8,0.52-1.2,0.84-0.36,0.32-0.56,0.64-0.2,0.28-0.44,0.84-0.16,0.28-0.28,0.52-0.12,0.2-0.12,0.4 0,0.4 0.68,0.84 0.68,0.4 2.04,0.96 1.08,0.44 1.4,1.2 0.36,0.76 0.64,1.44 0.08,0.16 0.16,0.6 0.12,0.4 0.04,0.48 0.08,0.08 0.08,0.16v-0.04q0.32,0.6-0.12,1.28-0.4,0.64-1.28,1.2-0.88,0.52-2,0.76h0.04q-0.6,0.08-1.2,0.12-0.56,0.04-1.08,0.04zm 12.72,-0.64q-1.56,-0.64-2.16,-2.08-0.6,-1.44-0.32,-3.84 0.08,-1.24-0.08,-1.64-0.16,-0.44-0.6,-0.84-0.12,-0.16-0.56,-0.52-0.44,-0.4-0.4,-0.6-0.04,-0.28 0.12,-0.68 0.16,-0.44 0.28,-0.48 0.28,-0.12 0.56,-0.28 0.32,-0.16 0.48,-0.08 0.16,0 0.48,0.2 0.36,0.2 0.36,0.36 0.16,0.28 0.48,-0.24 0.36,-0.52 0.76,-1.32 0.4,-0.64 1,-1.2 0.6,-0.56 1.2,-1 0.64,-0.48 1.08,-0.72 0.2,-0.08 0.76,-0.24 0.6,-0.16 1.24,-0.24 0.64,-0.12 0.96,-0.08 0.72,0.04 1.52,0.6 0.8,0.56 1.24,1.04 0.52,0.36 0.68,1.12 0.2,0.72 0.16,1.52-0.04,0.8-0.32,1.36-0.12,0.4-0.84,1.12-0.72,0.72-1.6,1.4-0.84,0.64-1.44,0.88-0.52,0.12-1.24,0.2-0.72,0.04-1.36,0-0.6,-0.08-0.84,-0.2-0.28,-0.16-0.48,0.12-0.16,0.24-0.28,1.36-0.04,0.44 0,0.76 0.08,0.32 0.16,0.48 0.28,0.48 0.56,0.72 0.28,0.2 1.04,0.12 0.76,-0.08 1.52,-0.92 0.8,-0.88 1.44,-1.4 0.16,-0.28 0.68,-0.36 0.56,-0.12 1.32,0.08 0.44,0.28 0.4,0.88 0,0.6-0.64,1.76-0.12,0.28-0.68,0.84-0.52,0.52-1.16,1.08-0.6,0.52-1,0.76-1.2,0.64-2.36,0.6-1.16,-0.04-2.12,-0.4zm 2.96,-9q0.6,-0.16 1,-0.32 0.44,-0.16 0.84,-0.52 0.4,-0.36 0.92,-1.08 0.16,-0.44 0.16,-0.76 0.04,-0.32-0.04,-0.4-0.32,-0.32-0.72,-0.2-0.36,0.08-0.8,0.4-0.28,0.12-0.8,0.52-0.48,0.36-0.96,0.84-0.44,0.44-0.72,0.84-0.24,0.36-0.08,0.44-0.08,0.16 0.44,0.2 0.56,0.04 0.76,0.04zm 10.56,9.4q-0.44,-0.08-0.96,-0.52-0.52,-0.48-0.96,-1.04-0.4,-0.6-0.52,-1 0,-0.08-0.12,-0.2-0.08,-0.12-0.08,-0.12-0.16,-0.12-0.2,-1.04 0,-0.96 0.12,-2.12 0.12,-1.16 0.28,-1.84 0.2,-0.64 0.6,-1.72 0.4,-1.12 0.68,-2l1.08,-2.32-1.6,-0.44q-0.28,-0.08-0.48,-0.32-0.16,-0.24-0.16,-0.4 0,-0.32 0.36,-0.92 0.36,-0.6 0.52,-0.6 0.2,0.04 0.72,0.04 0.56,0 1.08,-0.04 0.52,-0.04 0.64,-0.08 0.16,-0.08 0.32,-0.2 0.16,-0.16 0.24,-0.44 0.2,-0.44 0.36,-0.68 0.16,-0.24 0.44,-0.72 0.28,-0.52 0.44,-0.88 0.2,-0.36 0.6,-1 0.2,-0.28 0.44,-0.68 0.24,-0.4 0.6,-0.68 0.36,-0.32 1.16,-0.44 0.84,-0.16 1.44,0.36 0.32,0.4 0.36,0.76 0.04,0.36-0.32,0.92-0.32,0.68-0.76,1.24-0.4,0.52-0.76,1.2-0.64,0.88-0.24,1 0.4,0.12 2.24,-0.16 1.16,-0.2 1.68,0.24 0.52,0.44 0.6,1.12 0.12,0.96-0.2,1.16-0.32,0.2-1.84,0.2-0.96,0.16-1.64,0.2-0.68,0-1,0-0.52,0.04-0.68,0.04-0.16,0-0.48,0.08-0.32,0.08-0.48,0.28-0.12,0.16-0.28,0.48-0.16,0.16-0.48,0.84-0.32,0.68-0.8,1.48-0.56,1.68-0.96,3.24-0.36,1.52-0.64,3.04-0.12,0.76 0.04,1.12 0.2,0.32 1.04,0.4 0.44,0.04 1.28,0 0.84,-0.08 1.4,-0.24 0.44,-0.2 0.92,-0.4 0.48,-0.24 0.88,-0.48 0.36,-0.2 0.72,-0.4 0.36,-0.24 0.36,-0.24 0.2,-0.32 0.56,0.12 0.4,0.4 0.56,0.88 0,0.48-0.2,1.16-0.2,0.64-1.48,1.36-1.8,1.12-3.6,1.36-1.8,0.24-2.84,0.04 z"/>
+</g>
+</g>
+</g>
+<g transform="translate(986 97) rotate(-6)">
+<g class="k43">
+<clipPath id="wipeoak"><rect class="wipeoak" x="0" y="-50" width="197" height="68"/></clipPath>
+<g clip-path="url(#wipeoak)">
+<path transform="scale(1.04)" fill="#ffcf69" d="M 7.48,1.4Q6,0.32 5.12,-0.6 4.28,-1.56 4.2,-2.44q-0.08,-0.72 0,-1.96 0.12,-1.24 0.28,-2.44 0.16,-1.2 0.28,-1.8 0.2,-0.2 0.16,-0.52 0,-0.36 0,-0.36-0.04,-0.2 0.28,-1.04 0.32,-0.88 0.6,-2.24 0.8,-2.4 1.52,-4 0.76,-1.64 1.48,-2.8 0.72,-1.16 1.44,-2.12 1.64,-1.68 3.08,-2.68 1.48,-1 2.72,-1.56 0.8,-0.48 1.48,-0.76 0.68,-0.28 1.12,-0.08 2.24,0.48 3.8,1.96 1.56,1.48 2.08,4.28 0.28,1.76 0.32,3.2 0.08,1.4-0.2,2.8-0.28,1.36-1.04,3-0.72,1.64-2.04,3.84-1.64,3.24-3.6,5.44Q16.04,-0.12 14.08,1 12.16,2.12 10.4,2.2 8.68,2.32 7.48,1.4Zm 3.2,-2.64q0.92,-0.12 1.48,-0.36 0.6,-0.24 1.24,-0.92 0.64,-0.68 1.8,-2 1.04,-1.2 1.72,-2.04 0.72,-0.84 1.2,-1.72 0.52,-0.88 0.96,-2.08 0.48,-1.24 1.04,-3.16 0.32,-1.2 0.44,-1.76 0.16,-0.6 0.2,-1 0.04,-0.4 0,-1.08 0,-0.72 0,-2.16-0.04,-0.68-0.28,-1.52-0.24,-0.88-0.56,-1.24-0.4,-0.44-1.2,-0.76-0.8,-0.32-1.68,0.08-0.48,0.2-1.2,0.84-0.72,0.6-1.48,1.44-0.76,0.84-1.44,1.68-0.68,0.84-1.08,1.52-0.4,0.68-0.4,0.96 0,0-0.04,0.2 0,0.2-0.16,0.4-0.52,0.56-1.08,1.84-0.56,1.28-1.04,2.92-0.48,1.64-0.8,3.28-0.32,1.64-0.4,2.96 0,0.64 0,1.08 0,0.44 0.08,0.8 0.12,0.32 0.36,0.72 0.24,0.4 0.96,0.8 0.76,0.4 1.36,0.28zm 29.32,4.72q-0.16,0-0.6,-0.16-0.4,-0.12-0.6,-0.36-0.28,-0.28-0.4,-0.68-0.08,-0.4-0.08,-0.76 0,-0.44 0,-1.28 0,-0.8-0.08,-1.56 0,-1.16-0.04,-2.16-0.04,-1 0.12,-1.36-0.12,-0.56-0.04,-1.2 0.12,-0.68 0.12,-1.04l-0.16,-1.08h-2.16q-0.76,0.12-2.44,0.04-1.68,-0.12-3.76,-0.24l-0.52,0.84q-0.12,0.16-0.44,0.64-0.32,0.48-0.64,1.32-0.2,0.52-0.56,1.32-0.32,0.76-0.72,1.52-0.36,0.76-0.72,1.28-0.64,1.24-1.16,1.68-0.48,0.48-0.68,0.48-0.36,0-0.56,-0.04-0.2,-0.04-0.6,-0.32-0.8,-0.36-1.04,-1.12-0.2,-0.76 0.6,-1.92 0.2,-0.28 0.36,-0.56 0.16,-0.28 0.16,-0.28 0,-0.08 0.32,-0.8 0.36,-0.76 0.84,-1.68 0.48,-0.96 0.92,-1.68 0.44,-0.76 0.64,-0.84 0.72,-0.8-0.12,-1.52-0.28,-0.12-0.36,-0.68-0.08,-0.56 0.28,-1.04 0.36,-0.52 1.36,-0.44 0.4,-0.2 0.56,-0.28 0.2,-0.08 0.2,-0.24 0,-0.08 0.16,-0.48 0.2,-0.4 0.48,-0.92 0.28,-0.56 0.6,-1.08 0.32,-0.52 0.6,-0.88 0.44,-1.12 0.68,-1.48 0.24,-0.4 0.4,-0.76 0.2,-0.2 0.56,-0.88 0.36,-0.68 0.76,-1.32 0.56,-0.56 1,-1.2 0.48,-0.68 0.84,-1.12 0.2,-0.44 0.56,-0.96 0.4,-0.52 0.8,-1.08 0.76,-0.84 1.8,-1.36 1.08,-0.52 1.88,-0.16 0.92,0.4 1.72,1.6 0.8,1.16 0.92,2.84 0.12,0.92 0.24,2.08 0.16,1.12-0.04,1.68 0,0.72-0.04,1.76 0,1.04 0.12,1.96-0.16,0.76-0.12,1.72 0.04,0.92 0.04,1.28 0,0.36-0.04,1.16-0.04,0.76-0.04,1.32-0.04,1.52-0.08,2.52 0,1 0,1.92 0.04,0.88 0.04,2.08 0.08,3.16-0.44,4.48-0.48,1.36-1.4,1.48zm-8.08,-14.96q0,0 0.8,-0.08 0.8,-0.12 1.92,-0.08 1.32,-0.12 2.16,-0.04 0.84,0.04 1,-0.04 0.44,0.04 0.6,-0.36 0.16,-0.4 0.16,-1.04-0.08,-0.88-0.16,-2.2-0.04,-1.36-0.08,-2.72-0.04,-1.4 0,-2.4 0,-0.76-0.12,-1.52-0.12,-0.8-0.12,-0.8-0.08,-0.12-0.48,0.4-0.36,0.48-0.84,1.2-0.48,0.72-0.88,1.44-0.4,0.68-0.6,1-0.16,0.2-0.6,1.04-0.44,0.84-1,1.8-1.48,2.36-1.8,3.28-0.32,0.92 0.04,1.12zM 44.96,1.88q-0.52,-0.32-0.96,-0.8-0.44,-0.44-0.2,-1.28-0.04,-0.48 0.04,-0.92 0.12,-0.44 0.16,-0.6 0.2,0 0.24,-0.2 0.04,-0.24 0.04,-0.4 0,-0.32 0.24,-1.08 0.24,-0.76 0.48,-1.6 0.32,-0.68 0.6,-1.44 0.32,-0.76 0.32,-0.92 0,-0.32 0.16,-0.64 0.16,-0.36 0.36,-0.68 0.2,-0.48 0.28,-1.04 0.12,-0.6 0.12,-0.92 0.24,-0.52 0.52,-1.12 0.28,-0.6 0.44,-1.24 0.24,-0.68 0.72,-2 0.48,-1.36 1,-2.72 0.36,-0.76 0.68,-1.56 0.36,-0.84 0.64,-1.4 0.28,-0.6 0.4,-0.6 0,0 0,-0.12 0,-0.16 0,-0.32 0,-0.2 0.32,-0.76 0.32,-0.6 0.6,-1.24 0.4,-0.6 0.56,-1.12 0.16,-0.56 0.16,-0.56 0,0 0.16,-0.24 0.16,-0.28 0.32,-0.44 1.04,-0.56 1.76,-0.56 0.76,0 1.04,0.96 0.32,0.88 0.28,1.24-0.04,0.32-0.28,0.8-0.32,0.72-0.84,1.84-0.52,1.08-1.08,2.32-0.56,1.24-1.08,2.4-0.48,1.12-0.8,1.92-0.28,0.8-0.28,1l-1.68,4.12q-0.16,0.28-0.52,1.44-0.36,1.12-0.84,2.72-0.48,1.56-1,3.2-0.48,1.6-0.96,2.92-0.24,0.68-0.44,1.12-0.2,0.48-0.4,0.72-0.2,0.24-0.48,0.24-0.16,0-0.36,-0.12-0.2,-0.12-0.44,-0.32zm 14.16,-0.08q-0.36,0.04-1,-0.36-0.6,-0.36-1.32,-0.92-0.68,-0.56-1.32,-1.16-0.6,-0.6-0.96,-1.04-0.64,-0.92-1.64,-2.48-0.96,-1.56-1.44,-3.28-0.28,-1.28-0.6,-2.04-0.28,-0.8-0.28,-1.4l0.04,-2.48 2.92,-0.2q0.2,2.16 0.64,3.6 0.44,1.4 1.04,2.52 0.48,1.04 1.04,2.04 0.6,1 1.32,1.68 0.92,1 1.64,1.48 0.72,0.48 1.08,0.48 0.76,0.36 1.12,0.68 0.36,0.32 0.48,0.56 0.12,0.24 0.08,0.44 0.04,0.12-0.04,0.52-0.08,0.44-0.24,0.84-0.16,0.44-0.44,0.56-0.28,0.28-0.72,0.32-0.44,0.08-1.4,-0.36zm-9.28,-15.28 2.92,-2.16q0.12,-0.12 0.68,-0.64 0.6,-0.56 2.28,-1.84l5.28,-4.28q1,-0.52 1.84,-1.16 0.84,-0.64 1.4,-1 0.68,-0.48 1.4,-1 0.72,-0.52 0.88,-0.48 0.32,-0.16 0.76,0.32 0.44,0.44 0.72,1.08 0.32,0.6 0.28,0.92 0.08,0.4-0.12,0.68-0.2,0.28-1.04,0.76-1,0.44-1.6,0.84-0.56,0.4-0.64,0.6 0,0-0.84,0.64-0.84,0.64-2,1.44-1.6,1.08-2.64,1.92-1,0.8-1.32,1.28-0.16,0-0.32,0.12-0.12,0.12-0.28,0.08 0,0-0.32,0.24-0.32,0.2-0.48,0.44-0.08,0.2-0.36,0.52-0.24,0.32-0.6,0.28-0.28,0.16-1,0.68-0.72,0.48-1.52,1.08-0.76,0.6-1.32,1.08-0.56,0.48-0.6,0.56zm 17.92,6.6q-0.24,0-0.6,0-0.36,-0.04-0.8,-0.2-0.6,0-0.96,-0.24-0.32,-0.28-0.48,-0.56-0.44,-0.6 0.04,-0.92 0.52,-0.36 2,-0.52 1.36,-0.32 2.68,-0.44 1.32,-0.12 2.92,-0.12 1.04,0 1.68,0.2 0.68,0.2 1.12,0.64 0.6,0.6 0.28,1.28-0.32,0.64-1.24,0.48-0.28,0.04-1.2,0.08-0.88,0.04-1.6,0.12-0.44,0.04-1.56,0.12-1.12,0.08-2.28,0.08zM 82.48,4.24q-0.76,0.12-1.84,-0.04-1.08,-0.12-2.32,-0.44-0.64,-0.2-0.92,-0.48-0.24,-0.28-0.84,-1.04-0.4,-0.6-0.52,-1.36-0.08,-0.76 0.2,-1.36 0.32,-0.6 1.04,-0.72 0.32,-0.08 0.76,0.16 0.48,0.2 1,0.52 0.84,0.48 1.8,0.96 0.96,0.52 1.76,0.4 0.56,-0.12 1.32,-0.16 0.8,0 1.52,-0.12 0.76,-0.12 1.2,-0.44 2.12,-1.44 3.16,-2.28 1.04,-0.88 1.04,-0.88 0.08,-0.16 0.28,-0.24 0.24,-0.12 0.56,-0.24 0.24,-0.24 0.76,-0.76 0.52,-0.56 1,-1.08 0.52,-0.52 0.64,-0.6 0.08,-0.36 0.16,-0.56 0.08,-0.24 0.08,-0.48 0.32,-0.32 0.84,-1.32 0.56,-1.04 1.12,-2.28 0.56,-1.28 0.8,-2.32 0.52,-2.2 0.36,-4-0.16,-1.8-0.92,-3.24-0.76,-1.44-2.04,-2.52-0.44,-0.36-1.2,-0.76-0.76,-0.44-1.56,-0.8-0.8,-0.4-1.44,-0.6-0.6,-0.2-0.72,-0.16-0.16,0.04-0.64,1.24-0.44,1.16-1.12,3-0.64,1.84-1.4,3.96-0.72,2.08-1.4,3.96-0.2,0.76-0.52,1.6-0.28,0.84-0.48,1.48-0.2,0.6-0.2,0.8-0.44,0.68-0.92,2.08-0.48,1.4-0.8,4-0.36,1.36-0.52,2.28-0.16,0.88-0.32,0.84 0,0-0.04,0.36-0.04,0.4-0.16,0.52 0,0.24-0.48,0.32-0.48,0.08-1.12,-0.2-0.64,-0.28-1.2,-1.08-0.12,-0.44-0.2,-1.28-0.04,-0.88 0.28,-2.04 0.2,-0.76 0.56,-1.96 0.36,-1.2 0.8,-2.48 0.44,-1.28 0.8,-2.36 0.4,-1.08 0.56,-1.6 0.28,-0.68 0.8,-2.56 0.32,-1.04 0.64,-2.08 0.36,-1.04 0.68,-1.84 0.32,-0.84 0.44,-1.08 0.2,-0.52 0.48,-1.68 0.32,-1.2 0.96,-2.72l0.28,-1.32-0.44,-0.2q-0.48,0.16-0.76,0.12-0.24,-0.08-0.32,-0.12-0.24,0.08-0.64,-0.12-0.36,-0.24-0.68,-0.6-0.28,-0.36-0.36,-0.6-0.08,-0.16-0.12,-0.4 0,-0.28 0,-0.28 0.04,-0.24 0.68,-0.48 0.64,-0.28 1.64,-0.52 1.04,-0.24 2.2,-0.36 1.16,-0.12 2.16,-0.04 1.04,0.08 2.56,0.48 1.52,0.4 2.6,0.8 1.28,0.48 2.76,1.64 1.48,1.16 2.68,2.76 1.24,1.6 1.64,3.36 0.12,0.48 0.24,1.36 0.12,0.88 0.12,1.72 0.04,0.8-0.16,1.04-0.08,0.16-0.12,0.4 0,0.2 0.16,0.28-0.04,0.12-0.28,0.92-0.24,0.76-0.44,1.32-0.08,1.04-0.56,2.4-0.44,1.36-1,2.6-0.52,1.2-0.92,1.88-0.16,0-0.32,0.08-0.12,0.04 0.04,0.08 0,0.2-0.44,0.76-0.16,0.12-0.52,0.6-0.32,0.44-0.52,0.6-0.04,0.28-0.24,0.48-0.2,0.16-0.36,0.16 0,0-0.08,0-0.04,0-0.04,0.16-0.32,0.48-1.08,1.24-0.76,0.76-1.72,1.56-0.96,0.8-1.92,1.48-0.96,0.68-1.76,1-0.4,0.28-0.84,0.44-0.44,0.2-0.84,0.4-0.2,0.16-1.16,0.28-0.96,0.12-2.04,0.2-1.04,0.08-1.64,0.2zM 117.52,1.96q-0.96,0.12-1.48,0.12-0.48,0-0.92,-0.12-0.4,-0.12-1.08,-0.32-0.56,-0.36-1.28,-1-0.68,-0.64-0.88,-0.8 0,-0.2-0.12,-0.32-0.08,-0.12-0.08,-0.12-0.16,0-0.28,-0.68-0.08,-0.72-0.08,-1.68 0.04,-0.96 0.12,-1.8 0.12,-0.84 0.28,-1.12 0,-0.2 0.08,-0.48 0.12,-0.32 0.12,-0.52 0,-0.68 0.2,-0.68 0,0 0.08,0 0.12,-0.04 0.12,-0.16 0,-0.24 0.16,-0.64 0.16,-0.44 0.24,-0.8 0.2,-0.36 0.48,-1.24 0.32,-0.88 0.6,-1.64 0.2,-0.88 0.56,-1.76 0.36,-0.88 0.52,-1.4 0.56,-0.96 0.56,-1.44 0.08,-0.28 0.52,-1.16 0.48,-0.92 1.12,-2.16 0.64,-1.24 1.32,-2.52 0.68,-1.28 1.2,-2.24 0.52,-1 0.76,-1.36 0.68,-1.04 1.32,-1.44 0.64,-0.4 1,-0.4 0.2,0.08 0.56,0.44 0.4,0.36 0.72,0.8 0.36,0.4 0.4,0.64 0,0.08-0.28,0.68-0.28,0.6-0.72,1.32-0.44,0.68-0.88,1.16-0.12,0.16-0.16,0.28 0,0.12 0,0.12 0,0-0.28,0.48-0.24,0.44-0.6,1.12-0.36,0.64-0.64,1.24-0.28,0.6-0.32,0.88-0.24,0.28-0.68,1.16-0.4,0.84-0.8,1.84-0.4,0.96-0.72,1.68-0.32,0.72-0.4,0.8 0,0.2-0.04,0.4 0,0.16-0.16,0.36-0.12,0.28-0.44,1.28-0.28,0.96-0.8,2-0.28,1.2-0.68,2.12-0.4,0.92-0.6,1.12-0.16,0.4-0.16,0.48 0,0.04 0.16,0 0.2,-0.2 0.2,-0.04 0,0.12-0.2,0.44-0.16,0.4-0.2,0.88 0,0.44 0,1 0.04,0.8 0.4,1.2 0.4,0.4 1.24,0.4 1.36,-0.04 2.36,-0.2 1.04,-0.16 1.76,-0.32 1.32,-0.44 2.28,-0.24 1,0.16 1.4,0.68 0.24,0.36 0.28,0.88 0.04,0.48 0.04,0.68-0.12,0.16-1,0.48-0.84,0.36-2.04,0.72-1.2,0.36-2.36,0.6-1.12,0.28-1.8,0.32zm 10.8,-2.64q-0.32,-0.32-0.48,-0.96-0.12,-0.64-0.08,-1.24 0.04,-0.64 0.2,-0.96 0,-0.32 0.08,-0.48 0.12,-0.2 0.08,-0.36-0.04,-0.16 0.08,-0.56 0.12,-0.4 0.24,-0.76 0.28,-0.64 0.64,-1.64 0.36,-1.04 0.72,-2.08 0.36,-1.08 0.6,-1.84 0.24,-0.8 0.28,-0.96 0,-0.48 0.64,-0.52 0.48,-0.16 1.16,0.4 0.68,0.56 1.08,1.2 0.32,0.32 0.24,0.84-0.08,0.52-0.52,1.48-0.16,0.32-0.4,1.08-0.2,0.72-0.28,1.2-0.16,0.32-0.4,0.92-0.2,0.56-0.36,1.08-0.08,0.2-0.16,0.76-0.08,0.52-0.2,1.08-0.12,0.56-0.32,0.88-0.36,1.64-1.28,1.92-0.88,0.28-1.56,-0.48zm 4.32,-16.04q-0.44,-0.32-0.68,-0.76-0.2,-0.48-0.24,-0.84 0,-0.36 0.08,-0.44 0.4,-0.44 0.68,-1.16 0.32,-0.72 0.68,-1.32 0.08,-0.12 0.2,-0.32 0.16,-0.24 0.32,-0.28 0.48,-0.32 1.32,0.04 0.88,0.36 1.28,1 0.36,0.76 0.2,1.56-0.12,0.8-0.84,1.68-0.6,0.8-1.52,1.04-0.92,0.2-1.48,-0.2zm 6.24,16.76q-0.44,-0.08-0.96,-0.52-0.52,-0.48-0.96,-1.04-0.4,-0.6-0.52,-1 0,-0.08-0.12,-0.2-0.08,-0.12-0.08,-0.12-0.16,-0.12-0.2,-1.04 0,-0.96 0.12,-2.12 0.12,-1.16 0.28,-1.84 0.2,-0.64 0.6,-1.72 0.4,-1.12 0.68,-2l1.08,-2.32-1.6,-0.44q-0.28,-0.08-0.48,-0.32-0.16,-0.24-0.16,-0.4 0,-0.32 0.36,-0.92 0.36,-0.6 0.52,-0.6 0.2,0.04 0.72,0.04 0.56,0 1.08,-0.04 0.52,-0.04 0.64,-0.08 0.16,-0.08 0.32,-0.2 0.16,-0.16 0.24,-0.44 0.2,-0.44 0.36,-0.68 0.16,-0.24 0.44,-0.72 0.28,-0.52 0.44,-0.88 0.2,-0.36 0.6,-1 0.2,-0.28 0.44,-0.68 0.24,-0.4 0.6,-0.68 0.36,-0.32 1.16,-0.44 0.84,-0.16 1.44,0.36 0.32,0.4 0.36,0.76 0.04,0.36-0.32,0.92-0.32,0.68-0.76,1.24-0.4,0.52-0.76,1.2-0.64,0.88-0.24,1 0.4,0.12 2.24,-0.16 1.16,-0.2 1.68,0.24 0.52,0.44 0.6,1.12 0.12,0.96-0.2,1.16-0.32,0.2-1.84,0.2-0.96,0.16-1.64,0.2-0.68,0-1,0-0.52,0.04-0.68,0.04-0.16,0-0.48,0.08-0.32,0.08-0.48,0.28-0.12,0.16-0.28,0.48-0.16,0.16-0.48,0.84-0.32,0.68-0.8,1.48-0.56,1.68-0.96,3.24-0.36,1.52-0.64,3.04-0.12,0.76 0.04,1.12 0.2,0.32 1.04,0.4 0.44,0.04 1.28,0 0.84,-0.08 1.4,-0.24 0.44,-0.2 0.92,-0.4 0.48,-0.24 0.88,-0.48 0.36,-0.2 0.72,-0.4 0.36,-0.24 0.36,-0.24 0.2,-0.32 0.56,0.12 0.4,0.4 0.56,0.88 0,0.48-0.2,1.16-0.2,0.64-1.48,1.36-1.8,1.12-3.6,1.36-1.8,0.24-2.84,0.04zm 14.44,0.68q-2.2,0-3.4,-1.28-1.16,-1.28-1.16,-3.92 0,-1.44 0.52,-3.16 0.56,-1.72 1.44,-3.36 0.92,-1.64 2,-2.84 1.08,-1.24 2.16,-1.72 0.4,-0.2 0.84,-0.28 0.48,-0.12 0.92,-0.12 0.48,0 1.04,0.08 0.6,0.04 1.12,0.24 0.92,0.28 1.6,1.08 0.72,0.8 0.72,2.32 0,0.4-0.08,0.88-0.08,0.44-0.28,0.88-0.52,1.32-1.6,2.52-1.04,1.2-2.2,1.68-0.32,0.16-0.64,0.24-0.28,0.04-0.6,0.04-0.84,0-1.52,-0.24-0.64,-0.24-1.2,-0.64l-0.32,-0.28-0.2,0.4q-0.28,0.76-0.4,1.28-0.08,0.52-0.08,0.76 0,0.48 0.04,1 0.04,0.48 0.24,0.8 0.16,0.2 0.4,0.32 0.28,0.12 0.68,0.12 0.24,0 0.44,0 0.24,-0.04 0.4,-0.08 0.72,-0.16 1.16,-0.52 0.48,-0.4 1,-0.68l0.16,-0.08-0.04,-0.12q0.68,-0.36 0.92,-0.44 0.24,-0.12 0.36,-0.2 0.16,-0.16 0.36,-0.16 0.56,-0.08 1.08,0.32 0.56,0.36 0.56,0.92 0,0.24-0.36,0.76-0.32,0.52-0.84,1.04-0.48,0.48-1,0.76-0.12,0.04-0.24,0.12-0.12,0.04-0.24,0.12h0.04q-0.36,0.48-0.72,0.48h-0.32q-0.16,0.28-1.04,0.6-0.88,0.36-1.72,0.36zm 2.08,-9.64q0.36,0 0.64,-0.12 0.32,-0.12 0.6,-0.28 0.96,-0.68 1.24,-1.76 0.28,-1.08-0.2,-1.64-0.08,-0.12-0.2,-0.16-0.12,-0.08-0.28,-0.08-0.44,0-1,0.28-0.52,0.28-1.04,0.8-0.52,0.52-0.96,1.24l-0.52,0.84q0.08,-0.04 0.12,-0.04 0.08,-0.04 0.12,-0.04 0.36,0 0.48,0.24 0.12,0.24 0.28,0.48 0.2,0.24 0.72,0.24 z"/>
+</g>
+</g>
+</g>
+<path d="M1010 107Q1068 92 1158 90" stroke="#ffcf69" stroke-width="2.3" class="k44"/>
+</g>
+</svg>
