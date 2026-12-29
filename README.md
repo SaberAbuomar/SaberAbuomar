@@ -1,32 +1,63 @@
-# Saber Abuomar
+<img src="./assets/signal.svg" width="100%" alt="Saber Abuomar · Computer Science &amp; Engineering · USF, Tampa, Florida">
 
-I study Computer Science & Engineering at the University of South Florida. I build systems that turn noisy sensor readings into decisions. When should a headset register a selection? When should a scooter warn its rider?
+<p align="center">
+  <a href="https://www.linkedin.com/in/saberabuomar"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://devpost.com/SaberAbuomar"><strong>Devpost</strong></a> &nbsp; · &nbsp;
+  <a href="https://bullsconnect.usf.edu/bcic/leadership-team/"><strong>USF Brain Computer Interface Club</strong></a>
+</p>
+
+I’m Saber, a Computer Science & Engineering student at the University of South Florida. I like building things you can try for yourself. In one of our projects, you squeeze your fist to draw a bow in VR. In another, you choose a menu item just by looking at a flickering square.
 
 ## Selected Work
 
-### [N.O.O.R.](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader) · Hands-free communication
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Health Care winner at HackaBull VII** · EEG, Python, FastAPI
+### [N.O.O.R.](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader)
+**Hands-free communication**
 
-I worked on the backend that translated brain responses to two flickering targets into menu commands. Looking at the 6 Hz target meant `SELECT`, and 15 Hz meant `NEXT`. To reduce accidental selections, we waited for five consecutive matches before acting.
+<a href="https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader"><img src="./assets/noor.svg" width="100%" alt="N.O.O.R. uses a 6 Hz target for SELECT and a 15 Hz target for NEXT"></a>
 
-### [LiGuard](https://github.com/SaberAbuomar/Scooter-Guard-Laptop) · Scooter collision warnings
+I worked on the EEG backend for a two-command menu. To keep a stray glance from counting as a choice, we required five matching detections in a row.
 
-**[Run the simulation](https://github.com/SaberAbuomar/Scooter-Guard-Laptop#try-it-without-a-camera)** · [13 tests](https://github.com/SaberAbuomar/Scooter-Guard-Laptop/blob/main/test_liguard.py) · Python, NumPy, OAK-D Lite
+**Health Care winner · HackaBull VII**
 
-After two people I knew crashed their scooters, I proposed a rear-facing warning system and tested the camera’s depth estimates against a tape measure. The simulation shows why speed alone isn’t enough. Two cars approach at 3 m/s, but only the one directly behind the scooter triggers a warning.
+[View the demo ↗](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader)
+
+</td>
+<td width="50%" valign="top">
+
+### [LiGuard](https://github.com/SaberAbuomar/Scooter-Guard-Laptop)
+**Scooter collision warnings**
+
+<a href="https://github.com/SaberAbuomar/Scooter-Guard-Laptop"><img src="./assets/liguard.svg" width="100%" alt="In the simulation, a direct approach triggers an alert while a car passing alongside does not"></a>
+
+Two people I knew crashed their scooters. I proposed a rear-facing warning system and checked the OAK-D Lite’s depth estimates with a tape measure.
+
+**Python · NumPy · Stereo vision**
+
+[Run the simulation ↗](https://github.com/SaberAbuomar/Scooter-Guard-Laptop#try-it-without-a-camera) · [13 tests](https://github.com/SaberAbuomar/Scooter-Guard-Laptop/blob/main/test_liguard.py)
+
+</td>
+</tr>
+</table>
 
 ### More team projects
 
-| Project | What we built |
+| Project | How it works |
 | --- | --- |
-| **[ROARchery](https://devpost.com/software/rawrchery)** | A VR bow controlled by forearm muscle activity. We calibrated the draw for each player and used a vibrating vest to signal which direction a hit came from. |
-| **[G.R.A.S.P.](https://devpost.com/software/g-r-a-s-p)** | A grip-assistance prototype. Our team used an ESP32 and a single servo to press both intensity buttons on a stimulation unit. |
-| **[CogniVoice](https://devpost.com/software/cognivoice)** | A communication tool that lets users choose a suggested reply and hear it spoken aloud. I built the website and helped set up the EEG headset. |
-| **[NeurASSURE](https://devpost.com/software/neurassure)** | A prototype that pairs EEG readings with spoken descriptions of a camera’s view. I helped set up the EMOTIV headset. |
+| **[ROARchery](https://devpost.com/software/rawrchery)** | Squeeze to draw, relax to shoot. A forearm sensor measures muscle activity and a vibrating vest tells you which direction a hit came from. |
+| **[G.R.A.S.P.](https://devpost.com/software/g-r-a-s-p)** | Our grip-assistance prototype used an ESP32 and one servo to press both intensity buttons on a stimulation unit. |
+| **[CogniVoice](https://devpost.com/software/cognivoice)** | Users choose a suggested reply and hear it spoken aloud. I built the website and helped set up the EEG headset. |
+| **[NeurASSURE](https://devpost.com/software/neurassure)** | We paired EEG readings with spoken descriptions of a camera’s view. I helped set up the EMOTIV headset. |
 
-## Teaching at USF
+## From competing to teaching
 
-As Tech Chair of the [Brain Computer Interface Club](https://bullsconnect.usf.edu/bcic/leadership-team/), I helped organize [BCI Build Sprint](https://bciusf.club/), a 12-hour hackathon. I led workshops on planning a project with AI and getting a reliable signal from an EMOTIV headset.
+I went to seven hackathons in 2026. At [BCI Build Sprint](https://bciusf.club/), I got to help run one.
 
-[Build Sprint website source](https://github.com/SaberAbuomar/bciusf-site) · [Devpost portfolio](https://devpost.com/SaberAbuomar) · [LinkedIn](https://www.linkedin.com/in/saberabuomar)
+As Tech Chair of USF’s Brain Computer Interface Club, I led two workshops during our 12-hour event. In the first, I showed teams how to use AI to turn a rough idea into a project plan. In the second, we set up EMOTIV headsets and worked through what to check when the signal looked wrong.
+
+I want to become a professor someday. For now, I get to teach other students the things I wish I’d known at my first hackathon.
+
+[Explore the Build Sprint website source ↗](https://github.com/SaberAbuomar/bciusf-site)
