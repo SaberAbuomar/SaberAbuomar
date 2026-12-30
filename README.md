@@ -6,7 +6,7 @@
   <a href="https://bullsconnect.usf.edu/bcic/leadership-team/"><strong>USF Brain Computer Interface Club</strong></a>
 </p>
 
-I’m Saber, a Computer Science & Engineering student at USF interested in software engineering, embedded systems, and computer vision.
+I’m Saber Abuomar, a Computer Science & Engineering student at USF interested in software engineering, embedded systems, machine learning, and computer vision.
 
 ## Selected Work
 
