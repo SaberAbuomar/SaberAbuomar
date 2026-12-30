@@ -6,7 +6,7 @@
   <a href="https://bullsconnect.usf.edu/bcic/leadership-team/"><strong>USF Brain Computer Interface Club</strong></a>
 </p>
 
-I’m Saber, a Computer Science & Engineering student at USF. At hackathons, I build interfaces that turn brain and muscle signals into commands. Back on campus, I lead workshops with USF’s Brain Computer Interface Club, helping students set up EEG headsets and make sense of noisy signals.
+I’m Saber, a Computer Science & Engineering student at USF interested in brain-computer interfaces and computer vision.
 
 ## Selected Work
 
