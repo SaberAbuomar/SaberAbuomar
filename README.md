@@ -1,4 +1,4 @@
-<img src="./assets/blueprint.svg" width="100%" alt="Saber Abuomar · Computer Science &amp; Engineering · USF, Tampa, Florida. Drawings of an EEG headset and an OAK-D Lite camera.">
+<img src="./assets/waterfront.svg" width="100%" alt="Saber Abuomar · Computer Science &amp; Engineering · USF, Tampa, Florida. A crane lowers the O in Abuomar into the Tampa skyline.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saberabuomar"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
@@ -17,7 +17,7 @@ I’m Saber, a Computer Science & Engineering student at the University of South
 ### [N.O.O.R.](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader)
 **Hands-free communication**
 
-<a href="https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader"><img src="./assets/noor.svg" width="100%" alt="N.O.O.R. uses a 6 Hz target for SELECT and a 15 Hz target for NEXT"></a>
+<a href="https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader"><img src="./assets/noor.svg" width="100%" alt="N.O.O.R. · An EEG signal inside an eye"></a>
 
 I worked on the EEG backend for a two-command menu. To keep a stray glance from counting as a choice, we required five matching detections in a row.
 
@@ -31,7 +31,7 @@ I worked on the EEG backend for a two-command menu. To keep a stray glance from 
 ### [LiGuard](https://github.com/SaberAbuomar/Scooter-Guard-Laptop)
 **Scooter collision warnings**
 
-<a href="https://github.com/SaberAbuomar/Scooter-Guard-Laptop"><img src="./assets/liguard.svg" width="100%" alt="In the simulation, a direct approach triggers an alert while a car passing alongside does not"></a>
+<a href="https://github.com/SaberAbuomar/Scooter-Guard-Laptop"><img src="./assets/liguard.svg" width="100%" alt="LiGuard · A road and rising sun inside a shield"></a>
 
 Two people I knew crashed their scooters. I proposed a rear-facing warning system and checked the OAK-D Lite’s depth estimates with a tape measure.
 
