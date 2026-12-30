@@ -6,7 +6,7 @@
   <a href="https://bullsconnect.usf.edu/bcic/leadership-team/"><strong>USF Brain Computer Interface Club</strong></a>
 </p>
 
-I’m Saber, a Computer Science & Engineering student at USF looking for a **Summer 2027 software engineering internship**. I program in Python and C. For N.O.O.R., I wrote the logic that turns brain signals into commands for a hands-free menu.
+I’m Saber, a Computer Science & Engineering student at USF interested in software engineering, embedded systems, and computer vision.
 
 ## Selected Work
 
