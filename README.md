@@ -19,7 +19,7 @@ I’m Saber Abuomar, a Computer Science & Engineering student at USF interested 
 
 <a href="https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader"><img src="./assets/noor.svg" width="100%" alt="N.O.O.R. · A headset wearer looks between SELECT (6 Hz) and NEXT (15 Hz)."></a>
 
-I worked on the EEG backend for a two-command menu. To keep a stray glance from counting as a choice, we required five matching detections in a row.
+N.O.O.R. uses an EEG headset to detect which of two flickering targets a person is looking at. One target advances through the menu. The other selects the current item.
 
 **Health Care winner · HackaBull VII**
 
