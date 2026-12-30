@@ -17,7 +17,7 @@ I’m Saber, a Computer Science & Engineering student at the University of South
 ### [N.O.O.R.](https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader)
 **Hands-free communication**
 
-<a href="https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader"><img src="./assets/noor.svg" width="100%" alt="N.O.O.R. · An EEG signal inside an eye"></a>
+<a href="https://devpost.com/software/n-o-o-r-neuro-occipital-output-reader"><img src="./assets/noor.svg" width="100%" alt="N.O.O.R. · A headset wearer looks between SELECT (6 Hz) and NEXT (15 Hz)."></a>
 
 I worked on the EEG backend for a two-command menu. To keep a stray glance from counting as a choice, we required five matching detections in a row.
 
@@ -31,7 +31,7 @@ I worked on the EEG backend for a two-command menu. To keep a stray glance from 
 ### [LiGuard](https://github.com/SaberAbuomar/Scooter-Guard-Laptop)
 **Scooter collision warnings**
 
-<a href="https://github.com/SaberAbuomar/Scooter-Guard-Laptop"><img src="./assets/liguard.svg" width="100%" alt="LiGuard · A road and rising sun inside a shield"></a>
+<a href="https://github.com/SaberAbuomar/Scooter-Guard-Laptop"><img src="./assets/liguard.svg" width="100%" alt="LiGuard · Illustrated rear camera view with a warning as a car approaches."></a>
 
 Two people I knew crashed their scooters. I proposed a rear-facing warning system and checked the OAK-D Lite’s depth estimates with a tape measure.
 
