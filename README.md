@@ -52,12 +52,17 @@ Two people I knew crashed their scooters. I proposed a rear-facing warning syste
 | **[CogniVoice](https://devpost.com/software/cognivoice)** | Users choose a suggested reply and hear it spoken aloud. I built the website and helped set up the EEG headset. |
 | **[NeurASSURE](https://devpost.com/software/neurassure)** | We paired EEG readings with spoken descriptions of a camera’s view. I helped set up the EMOTIV headset. |
 
-## From competing to teaching
+## Leadership at BCI USF
 
-I went to seven hackathons in 2026. At [BCI Build Sprint](https://bciusf.club/), I got to help run one.
+I serve as **Tech Chair and Expo Chair** of the University of South Florida’s Brain Computer Interface Club.
 
-As Tech Chair of USF’s Brain Computer Interface Club, I led two workshops during our 12-hour event. In the first, I showed teams how to use AI to turn a rough idea into a project plan. In the second, we set up EMOTIV headsets and worked through what to check when the signal looked wrong.
+**Technical Workshops**<br>
+I lead weekly hands-on workshops where students build projects using brain-computer interfaces. Our current project explores how brain signals can steer a robotic vehicle, with the long-term goal of making powered wheelchairs more accessible to people who cannot operate a joystick.
 
-I want to become a professor someday. For now, I get to teach other students the things I wish I’d known at my first hackathon.
+**Engineering Expo**<br>
+I coordinate our club’s demonstration for USF’s annual Engineering Expo, introducing visitors to brain-computer interfaces through an interactive experience.
 
-[Explore the Build Sprint website source ↗](https://github.com/SaberAbuomar/bciusf-site)
+**BCI Build Sprint**<br>
+I helped organize USF’s first 12-hour BCI hackathon, built the official event website, and led two workshops covering AI-assisted project planning and EMOTIV EEG headset setup.
+
+[Event Website ↗](https://bciusf.club/) · [Source Code ↗](https://github.com/SaberAbuomar/bciusf-site)
